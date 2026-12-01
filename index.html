@@ -284,7 +284,8 @@
   .vs-team span { display: block; font-size: 0.72rem; color: var(--muted); margin-top: 4px; }
   .vs-mid { font-weight: 800; color: var(--section-accent); }
   section.sec-whatif { --section-accent: var(--acc-gold); }
-  .wi-table td:first-child { white-space: normal; }
+  .wi-table td:nth-child(2) { white-space: normal; }
+  .wi-table tr.wi-cut td { border-bottom: 2px dashed var(--section-accent); }
   .rank-chart-card { margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--border); }
   .rank-chart-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -2px; }
   .rank-chart-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); margin: 0 0 4px; }
@@ -895,16 +896,24 @@
 
   <section class="sec-whatif">
     <h2>🤔 What If They Tried?</h2>
-    <p class="subtitle" style="margin:0 0 10px;">Weeks 6–12, since Spoo's Tank for J Smith and Jaxson Eat My Dartbox stopped setting real lineups. Records include the league-median game. "Likely" starts each week's highest-projected players on their roster (Sleeper's own projections) and counts what those players actually scored. "Perfect" is the best possible lineup in hindsight. Taxi-squad and IR players are left out.</p>
+    <p class="subtitle" style="margin:0 0 10px;">Spoo's Tank for J Smith and Jaxson Eat My Dartbox stopped setting real lineups in Week 6. This is the full league standings as it is, and as it would be if both of them had kept playing from Week 6 through Week 12. Records include the league-median game, ties go to total points, and the top six make the playoffs. "Likely" starts each week's highest-projected players on their roster (Sleeper's own projections) and counts what those players actually scored. "Perfect" is the best possible lineup in hindsight. Taxi-squad and IR players are left out.</p>
     <div class="table-scroll">
     <table class="wi-table">
-      <tr><th>Team</th><th class="num">Actual</th><th class="num">Likely</th><th class="num">Perfect</th></tr>
-      <tr><td>Spoo's Tank for J Smith</td><td class="num">0-14</td><td class="num">1-13</td><td class="num">3-11</td></tr>
-      <tr><td>Jaxson Eat My Dartbox</td><td class="num">1-13</td><td class="num">5-9</td><td class="num">9-5</td></tr>
+      <tr><th>#</th><th>Team</th><th class="num">Actual</th><th class="num">Likely</th><th class="num">Perfect</th></tr>
+      <tr><td class="rank">1</td><td>The DynaSteve</td><td class="num">22-2</td><td class="num"><strong>22-2</strong></td><td class="num">22-2</td></tr>
+      <tr><td class="rank">2</td><td>Fuck them picks</td><td class="num">19-5</td><td class="num"><strong>19-5</strong></td><td class="num">17-7</td></tr>
+      <tr><td class="rank">3</td><td>Sun God's Chosen People</td><td class="num">17-7</td><td class="num"><strong>17-7</strong></td><td class="num">16-8</td></tr>
+      <tr><td class="rank">4</td><td>Ashton Bottom Jeantys</td><td class="num">15-9</td><td class="num"><strong>14-10</strong></td><td class="num">13-11</td></tr>
+      <tr><td class="rank">5</td><td>Dianna's DoubleDeez</td><td class="num">11-13</td><td class="num"><strong>11-13</strong></td><td class="num">10-14</td></tr>
+      <tr class="wi-cut"><td class="rank">6</td><td>Tucking DicK</td><td class="num">10-14</td><td class="num"><strong>9-15</strong></td><td class="num">9-15</td></tr>
+      <tr><td class="rank">7</td><td>The Cleveland Browns</td><td class="num">10-14</td><td class="num"><strong>9-15</strong></td><td class="num">9-15</td></tr>
+      <tr><td class="rank">8</td><td>Bill Cosby-Merritt</td><td class="num">10-14</td><td class="num"><strong>8-16</strong></td><td class="num">7-17</td></tr>
+      <tr><td class="rank">9</td><td>Jaxson Eat My Dartbox</td><td class="num">3-21</td><td class="num"><strong>7-17</strong></td><td class="num">11-13</td></tr>
+      <tr><td class="rank">10</td><td>Spoo's Tank for J Smith</td><td class="num">3-21</td><td class="num"><strong>4-20</strong></td><td class="num">6-18</td></tr>
     </table>
     </div>
     <div class="recap" style="margin-top:12px;">
-      <p>Ryan's roster really is this bad. After the sell-off, even a perfect lineup every week only goes 3-11, and the most likely version goes 1-13. The tank didn't cost Ryan much. Wimmer is a different story: a normal, projections-based lineup goes 5-9 over these seven weeks, and a perfect one goes 9-5. In Week 8 alone, Joe Burrow (39.5) and Tee Higgins (37.5) sat on Wimmer's bench behind an empty lineup.</p>
+      <p>Ryan's roster really is this bad. Over the tank weeks, even a perfect lineup every week only goes 3-11, and the likely version goes 1-13, so the tank cost Ryan about one win. Wimmer is a different story: a normal, projections-based lineup goes 5-9 over those weeks, and a perfect one goes 9-5. With perfect lineups Wimmer would be 11-13 right now, in fifth place and in playoff position. In Week 8 alone, Joe Burrow (39.5) and Tee Higgins (37.5) sat on Wimmer's bench behind an empty lineup.</p>
     </div>
     <p class="nm-label" style="margin-top:12px;">Who got free wins (most likely lineups)</p>
     <ul class="nm-list">
@@ -914,7 +923,7 @@
       <li><strong>Ashton Bottom Jeantys.</strong> A Week 8 median win.</li>
     </ul>
     <div class="recap" style="margin-top:12px;">
-      <p>That matters right now. Will, Joe and Nic are all 10-14 and chasing the commissioner (11-13) for the last two playoff spots. Take away the free wins and Will is 8-16, Joe and Nic are 9-15, and the commissioner, the only one of the four who got nothing from the tank, is alone in fifth. The tank hasn't decided the race, but it has been propping up three of the four teams in it.</p>
+      <p>That matters right now. In the real standings, Will, Joe and Nic are all 10-14 and one win behind the commissioner (11-13). With likely lineups, Will drops to 8-16, Joe and Nic to 9-15, and the commissioner, the only one of the four who got nothing from the tank, would be two wins clear of seventh. The same six teams would be in playoff position, but three of the four teams fighting for the last two spots have been propped up by the tank.</p>
     </div>
   </section>
 
