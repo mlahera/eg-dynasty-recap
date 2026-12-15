@@ -283,6 +283,36 @@
   .vs-team strong { display: block; font-size: 0.88rem; line-height: 1.3; overflow-wrap: anywhere; }
   .vs-team span { display: block; font-size: 0.72rem; color: var(--muted); margin-top: 4px; }
   .vs-mid { font-weight: 800; color: var(--section-accent); }
+  section.sec-root { --section-accent: var(--acc-blue); }
+  section.sec-retro { --section-accent: var(--acc-green); }
+  .po-table td:nth-child(2) { white-space: normal; }
+  .po-rec { display: block; font-size: 0.72rem; font-weight: 400; color: var(--muted); }
+  .bk-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 6px 0 4px; padding-bottom: 4px; }
+  .bk-svg { display: block; font-family: inherit; }
+  .bk-box { fill: var(--panel); stroke: var(--border); stroke-width: 1.2; }
+  .bk-div { stroke: var(--border); stroke-width: 1; }
+  .bk-line { fill: none; stroke: var(--muted); stroke-width: 1.4; opacity: 0.7; }
+  .bk-line.bk-l { stroke-dasharray: 4 3; }
+  .bk-t { fill: var(--text); font-size: 11.5px; font-weight: 700; }
+  .bk-t.bk-tbd { fill: var(--muted); font-weight: 600; }
+  .bk-t.bk-crown { fill: var(--section-accent); }
+  .bk-seed { fill: var(--section-accent); }
+  .bk-s { fill: var(--muted); font-size: 10.5px; }
+  .bk-note { font-size: 11px; }
+  .bk-h { fill: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: 0.06em; }
+  .bk-side { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+  .bk-mini { border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; line-height: 1.4; }
+  .rt-grid { display: grid; gap: 10px; }
+  .rt-card { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+  .rt-when { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .rt-title { font-weight: 800; margin: 2px 0 0; }
+  .rr-table th, .rr-table td { padding: 5px 6px; text-align: center; }
+  .rr-table td:first-child, .rr-table th:first-child { text-align: left; position: sticky; left: 0; z-index: 1; background: var(--panel); box-shadow: 6px 0 6px -6px rgba(0,0,0,0.35); white-space: nowrap; }
+  .rr-table td.rr-in { background: color-mix(in srgb, var(--up) 22%, transparent); font-weight: 700; }
+  .rr-table td.rr-out { background: color-mix(in srgb, var(--down) 22%, transparent); font-weight: 700; }
+  .rr-table tr.wi-cut td { border-bottom: 2px dashed var(--section-accent); }
+  .rr-table tr.rr-hits td { color: var(--muted); font-size: 0.78rem; border-top: 1px solid var(--border); }
+  @media (max-width: 480px) { .bk-side { grid-template-columns: 1fr; } }
   section.sec-playoffs { --section-accent: var(--acc-gold); }
   section.sec-whatif { --section-accent: var(--acc-gold); }
   .wi-table td:nth-child(2) { white-space: normal; }
@@ -387,24 +417,350 @@
   </div>
 
   <section class="sec-gold">
-    <h2>🏆 Power Rankings</h2>
-    <p class="subtitle" style="margin:0 0 14px;">A "who wins the season" ranking: record and points scored (results so far) blended with roster production (this season's output, started or not) and rest-of-season projections (Sleeper's own updated projections for every rostered player, summed through the week-17 championship). Not a dynasty/rebuild ranking — see the Dynasty Stats tab for that.</p>
+    <h2>🔮 Playoff Predictor</h2>
+    <p class="subtitle" style="margin:0 0 14px;">The regular season is done, so the weekly power rankings retire here (they're graded further down). This is 20,000 simulations of the rest of the bracket, using Sleeper's projections for each team's best healthy lineup every week and how much each team's score has swung this season. Questionable players count as a coin flip for Week 15.</p>
     <div class="table-scroll">
-    <table>
-      <tr><th>#</th><th>Team</th><th>Record</th><th class="num">Score</th><th class="num">Roster Pts</th><th class="num">ROS Proj</th><th>Move</th></tr>
-      <tr class="top-rank"><td class="rank">1</td><td>The DynaSteve</td><td>26-2</td><td class="num">1.000</td><td class="num">4037.0</td><td class="num">1.0K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">2</td><td>Fuck them picks</td><td>21-7</td><td class="num">.682</td><td class="num">3544.1</td><td class="num">0.8K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">3</td><td>Ashton Bottom Jeantys</td><td>18-10</td><td class="num">.681</td><td class="num">3482.6</td><td class="num">0.9K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">4</td><td>Sun God's Chosen People</td><td>17-11</td><td class="num">.616</td><td class="num">3470.2</td><td class="num">0.8K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">5</td><td>CuckyBucky&KingGordonII</td><td>13-15</td><td class="num">.557</td><td class="num">3195.3</td><td class="num">0.9K</td><td class="move-up">▲3</td></tr>
-      <tr><td class="rank">6</td><td>Tucking DicK</td><td>14-14</td><td class="num">.551</td><td class="num">3366.4</td><td class="num">0.8K</td><td class="move-down">▼1</td></tr>
-      <tr><td class="rank">7</td><td>Bill Cosby-Merritt</td><td>11-17</td><td class="num">.529</td><td class="num">3436.3</td><td class="num">0.8K</td><td class="move-down">▼1</td></tr>
-      <tr><td class="rank">8</td><td>Dianna's DoubleDeez</td><td>14-14</td><td class="num">.487</td><td class="num">3231.3</td><td class="num">0.8K</td><td class="move-down">▼1</td></tr>
-      <tr><td class="rank">9</td><td>Jaxson Eat My Dartbox</td><td>3-25</td><td class="num">.027</td><td class="num">2680.5</td><td class="num">0.6K</td><td class="move-up">▲1</td></tr>
-      <tr><td class="rank">10</td><td>123 Packers</td><td>3-25</td><td class="num">.009</td><td class="num">2572.4</td><td class="num">0.6K</td><td class="move-down">▼1</td></tr>
+    <table class="po-table">
+      <tr><th>#</th><th>Team</th><th class="num">Semis</th><th class="num">Final</th><th class="num">Title</th></tr>
+      <tr class="top-rank"><td class="rank">1</td><td>The DynaSteve<span class="po-rec">26-2</span></td><td class="num">bye</td><td class="num">69%</td><td class="num"><strong>50%</strong></td></tr>
+      <tr><td class="rank">2</td><td>Fuck them picks<span class="po-rec">21-7</span></td><td class="num">bye</td><td class="num">49%</td><td class="num"><strong>16%</strong></td></tr>
+      <tr><td class="rank">3</td><td>Ashton Bottom Jeantys<span class="po-rec">18-10</span></td><td class="num">64%</td><td class="num">37%</td><td class="num"><strong>12%</strong></td></tr>
+      <tr><td class="rank">4</td><td>Sun God's Chosen People<span class="po-rec">17-11</span></td><td class="num">62%</td><td class="num">23%</td><td class="num"><strong>15%</strong></td></tr>
+      <tr><td class="rank">5</td><td>Tucking DicK<span class="po-rec">14-14</span></td><td class="num">38%</td><td class="num">8%</td><td class="num"><strong>3%</strong></td></tr>
+      <tr><td class="rank">6</td><td>Dianna's DoubleDeez<span class="po-rec">14-14</span></td><td class="num">36%</td><td class="num">14%</td><td class="num"><strong>3%</strong></td></tr>
     </table>
     </div>
-    <p style="margin-top:12px; font-size:0.9rem; line-height:1.55;"><strong>The regular season is over.</strong> The DynaSteve finished 26-2 and is the 1 seed, and Fuck them picks (21-7) is the 2 seed. Both have a bye. Ashton Bottom Jeantys (18-10) is the 3 seed and Sun God's Chosen People (17-11) the 4. Tucking DicK and the commissioner both finished 14-14, and Joe gets the 5 seed on points. <strong>CuckyBucky&KingGordonII</strong> went 2-0 in the last week and still missed by a game at 13-15. This table ranks roster strength along with record, so it doesn't match the seeds. Nic jumps three spots to #5 with the second-best rest-of-season projection in the league, and the commissioner, the 6 seed, sits #8.</p>
+    <div class="recap" style="margin-top:12px;">
+      <p><strong>Steve is a coin flip to win it all, and nobody else is close.</strong> The DynaSteve has the highest projected lineup in all three playoff weeks, and wins the title in 50.1% of simulations. Nick has the other bye but not the roster to match it. Nick's Week 16 lineup projects 167.6, lower than Brandon's 175.1, and Brandon is the likely semifinal opponent. That's why Nick (16.5%) is barely ahead of Jack (15.4%), who has to win an extra game.</p>
+      <p>Round one leans toward the higher seeds. Brandon beats the commissioner 63.5% of the time even with Trevor Lawrence's status up in the air, and Jack beats Joe 62.1% of the time. Joe and the commissioner are both around 3% to win the title.</p>
+    </div>
+    <p class="nm-label" style="margin-top:16px;">Toilet bowl: who gets which pick</p>
+    <div class="table-scroll">
+    <table class="po-table">
+      <tr><th>#</th><th>Team</th><th class="num">1.01</th><th class="num">1.02</th><th class="num">1.03</th><th class="num">1.04</th></tr>
+      <tr><td class="rank">7</td><td>CuckyBucky&amp;<wbr>KingGordonII<span class="po-rec">13-15</span></td><td class="num">–</td><td class="num">–</td><td class="num">70%</td><td class="num">30%</td></tr>
+      <tr><td class="rank">8</td><td>Bill Cosby-Merritt<span class="po-rec">11-17</span></td><td class="num">–</td><td class="num">–</td><td class="num">30%</td><td class="num">70%</td></tr>
+      <tr><td class="rank">9</td><td>Jaxson Eat My Dartbox<span class="po-rec">3-25</span></td><td class="num">36%</td><td class="num">64%</td><td class="num">–</td><td class="num">–</td></tr>
+      <tr><td class="rank">10</td><td>123 Packers<span class="po-rec">3-25</span></td><td class="num">64%</td><td class="num">36%</td><td class="num">–</td><td class="num">–</td></tr>
+    </table>
+    </div>
+    <div class="recap" style="margin-top:12px;">
+      <p>This assumes Ryan and Wimmer keep tanking and Nic and Will play to win. Losing in round one is the only way to get the 1.01 or 1.02, so both tankers should lose this week and meet in Week 16 for last place. That game is a race to the bottom: whoever scores less is the king of last place, with the punishment and the 1.01. The move is to start only a defense and hope it goes negative. Here, a defense that allows 28 points and 400 yards is at -4 before any sacks or takeaways.</p>
+      <p>Ryan comes in prepared. Ryan's ten defenses include the three lowest-projected defenses in the league for Week 16: the Colts against Cincinnati (1.33), the Giants against Detroit (1.37) and the Cowboys against Jacksonville (1.69). They're all on Ryan's roster, so Wimmer can't pick one up. Wimmer's worst option is the 49ers against Kansas City (4.36). Ryan finishes last 63.9% of the time.</p>
+    </div>
+  </section>
+
+  <section class="sec-playoffs">
+    <h2>🗓️ The Bracket</h2>
+    <p class="subtitle" style="margin:0 0 12px;">Under each team: its projected score for the week, and its odds from the Playoff Predictor. On a phone, swipe sideways to see each whole bracket.</p>
+    <p class="nm-label">Championship</p>
+    <div class="bk-scroll"><svg class="bk-svg" viewBox="0 0 646 350" width="646" height="350" role="img" aria-label="Championship bracket">
+<text class="bk-h" x="0" y="12">ROUND ONE · WEEK 15</text>
+<text class="bk-h" x="225" y="12">SEMIFINALS · WEEK 16</text>
+<text class="bk-h" x="450" y="12">FINAL · WEEK 17</text>
+<rect class="bk-box" x="0" y="26" width="196" height="40" rx="8"/>
+<text class="bk-t" x="10" y="43"><tspan class="bk-seed">#1</tspan> The DynaSteve</text>
+<text class="bk-s" x="10" y="58">Steve · bye · 186.4 in Wk 16</text>
+<rect class="bk-box" x="0" y="86" width="196" height="80" rx="8"/>
+<text class="bk-t" x="10" y="103"><tspan class="bk-seed">#4</tspan> Sun God's Chosen People</text>
+<text class="bk-s" x="10" y="118">Jack · 177.7 · wins 62%</text>
+<line class="bk-div" x1="0" y1="126" x2="196" y2="126"/>
+<text class="bk-t" x="10" y="143"><tspan class="bk-seed">#5</tspan> Tucking DicK</text>
+<text class="bk-s" x="10" y="158">Joe · 164.8 · wins 38%</text>
+<rect class="bk-box" x="0" y="206" width="196" height="40" rx="8"/>
+<text class="bk-t" x="10" y="223"><tspan class="bk-seed">#2</tspan> Fuck them picks</text>
+<text class="bk-s" x="10" y="238">Nick · bye · 167.6 in Wk 16</text>
+<rect class="bk-box" x="0" y="266" width="196" height="80" rx="8"/>
+<text class="bk-t" x="10" y="283"><tspan class="bk-seed">#3</tspan> Ashton Bottom Jeantys</text>
+<text class="bk-s" x="10" y="298">Brandon · 174.6 · wins 64%</text>
+<line class="bk-div" x1="0" y1="306" x2="196" y2="306"/>
+<text class="bk-t" x="10" y="323"><tspan class="bk-seed">#6</tspan> Dianna's DoubleDeez</text>
+<text class="bk-s" x="10" y="338">Commissioner · 160.3 · wins 36%</text>
+<rect class="bk-box" x="225" y="46" width="196" height="80" rx="8"/>
+<text class="bk-t" x="235" y="63"><tspan class="bk-seed">#1</tspan> The DynaSteve</text>
+<text class="bk-s" x="235" y="78">Steve · 69% to reach the final</text>
+<line class="bk-div" x1="225" y1="86" x2="421" y2="86"/>
+<text class="bk-t bk-tbd" x="235" y="103">Winner of #4 vs #5</text>
+<text class="bk-s" x="235" y="118">Jack 62% · Joe 38%</text>
+<rect class="bk-box" x="225" y="226" width="196" height="80" rx="8"/>
+<text class="bk-t" x="235" y="243"><tspan class="bk-seed">#2</tspan> Fuck them picks</text>
+<text class="bk-s" x="235" y="258">Nick · 49% to reach the final</text>
+<line class="bk-div" x1="225" y1="266" x2="421" y2="266"/>
+<text class="bk-t bk-tbd" x="235" y="283">Winner of #3 vs #6</text>
+<text class="bk-s" x="235" y="298">Brandon 64% · Commissioner 36%</text>
+<rect class="bk-box" x="450" y="136" width="196" height="80" rx="8"/>
+<text class="bk-t bk-tbd" x="460" y="153">Top half winner</text>
+<text class="bk-s" x="460" y="168">Steve 69% · Jack 23%</text>
+<line class="bk-div" x1="450" y1="176" x2="646" y2="176"/>
+<text class="bk-t bk-tbd" x="460" y="193">Bottom half winner</text>
+<text class="bk-s" x="460" y="208">Nick 49% · Brandon 37%</text>
+<text class="bk-s bk-note" x="460" y="238">🏆 Champion picks 1.10</text>
+<text class="bk-s bk-note" x="460" y="254">Runner-up picks 1.09</text>
+<text class="bk-s bk-note" x="460" y="270">Favorite: Steve, 50%</text>
+<path class="bk-line" d="M196,46 H210.5 V66 H225"/>
+<path class="bk-line" d="M196,126 H210.5 V106 H225"/>
+<path class="bk-line" d="M196,226 H210.5 V246 H225"/>
+<path class="bk-line" d="M196,306 H210.5 V286 H225"/>
+<path class="bk-line" d="M421,86 H435.5 V156 H450"/>
+<path class="bk-line" d="M421,266 H435.5 V196 H450"/>
+</svg></div>
+    <div class="bk-side">
+      <div class="bk-mini"><span class="nm-side">3rd place · Week 17 · still for money</span>Semifinal losers. Winner picks 1.08, loser 1.07. Most likely: Nick (51%) and Jack (39%).</div>
+      <div class="bk-mini"><span class="nm-side">5th place · Week 16</span>Round-one losers. Winner picks 1.06, loser 1.05.</div>
+    </div>
+    <div class="recap" style="margin:12px 0 18px;">
+      <p><strong>The commissioner vs. Brandon.</strong> Brandon's lineup projects 174.6 to the commissioner's 160.3, and that's with Lawrence counted as a coin flip. If he sits, the spot next to Baker Mayfield goes to Mason Rudolph, Tommy DeVito or Kedon Slovis. The commissioner's way through is the receivers: Drake London, Carnell Tate and Zay Flowers scored 68.6 together in Week 14.</p>
+      <p><strong>Jack vs. Joe, again.</strong> Joe won the Week 14 meeting 187.3 to 152.88. On paper it's still Jack's game, 177.7 to 164.8, and Jack's team has outscored Joe's by 94 points this season. Joe has the better recent form: 176.66 and 187.3 in the last two weeks.</p>
+    </div>
+    <p class="nm-label">Toilet bowl</p>
+    <div class="bk-scroll"><svg class="bk-svg" viewBox="0 0 646 236" width="646" height="236" role="img" aria-label="Toilet bowl bracket">
+<text class="bk-h" x="0" y="12">ROUND ONE · WEEK 15</text>
+<text class="bk-h" x="225" y="12">WEEK 16</text>
+<text class="bk-h" x="450" y="12">WHAT'S AT STAKE</text>
+<rect class="bk-box" x="0" y="26" width="196" height="80" rx="8"/>
+<text class="bk-t" x="10" y="43"><tspan class="bk-seed">#7</tspan> CuckyBucky&amp;KingGordonII</text>
+<text class="bk-s" x="10" y="58">Nic · 169.4</text>
+<line class="bk-div" x1="0" y1="66" x2="196" y2="66"/>
+<text class="bk-t" x="10" y="83"><tspan class="bk-seed">#10</tspan> 123 Packers</text>
+<text class="bk-s" x="10" y="98">Ryan · tanking</text>
+<rect class="bk-box" x="0" y="146" width="196" height="80" rx="8"/>
+<text class="bk-t" x="10" y="163"><tspan class="bk-seed">#8</tspan> Bill Cosby-Merritt</text>
+<text class="bk-s" x="10" y="178">Will · 140.6</text>
+<line class="bk-div" x1="0" y1="186" x2="196" y2="186"/>
+<text class="bk-t" x="10" y="203"><tspan class="bk-seed">#9</tspan> Jaxson Eat My Dartbox</text>
+<text class="bk-s" x="10" y="218">Wimmer · tanking</text>
+<rect class="bk-box" x="225" y="26" width="196" height="80" rx="8"/>
+<text class="bk-t bk-tbd" x="235" y="43">Winner of #7 vs #10</text>
+<text class="bk-s" x="235" y="58">Most likely Nic</text>
+<line class="bk-div" x1="225" y1="66" x2="421" y2="66"/>
+<text class="bk-t bk-tbd" x="235" y="83">Winner of #8 vs #9</text>
+<text class="bk-s" x="235" y="98">Most likely Will</text>
+<rect class="bk-box" x="225" y="146" width="196" height="80" rx="8"/>
+<text class="bk-t bk-tbd" x="235" y="163">Loser of #7 vs #10</text>
+<text class="bk-s" x="235" y="178">Most likely Ryan</text>
+<line class="bk-div" x1="225" y1="186" x2="421" y2="186"/>
+<text class="bk-t bk-tbd" x="235" y="203">Loser of #8 vs #9</text>
+<text class="bk-s" x="235" y="218">Most likely Wimmer</text>
+<rect class="bk-box" x="450" y="26" width="196" height="80" rx="8"/>
+<text class="bk-t" x="460" y="43">Winner gets the 1.03</text>
+<text class="bk-s" x="460" y="58">Loser gets the 1.04</text>
+<line class="bk-div" x1="450" y1="66" x2="646" y2="66"/>
+<text class="bk-t" x="460" y="83">Nic 70% · Will 30%</text>
+<text class="bk-s" x="460" y="98">Odds of getting the 1.03</text>
+<rect class="bk-box" x="450" y="146" width="196" height="80" rx="8"/>
+<text class="bk-t bk-crown" x="460" y="163">👑 King of last place</text>
+<text class="bk-s" x="460" y="178">Loser: punishment + 1.01</text>
+<line class="bk-div" x1="450" y1="186" x2="646" y2="186"/>
+<text class="bk-t" x="460" y="203">Ryan 64% · Wimmer 36%</text>
+<text class="bk-s" x="460" y="218">Odds of finishing last · winner 1.02</text>
+<path class="bk-line" d="M196,66 H208 V46 H225"/>
+<path class="bk-line bk-l" d="M196,66 H208 V166 H225"/>
+<path class="bk-line" d="M196,186 H220 V86 H225"/>
+<path class="bk-line bk-l" d="M196,186 H220 V206 H225"/>
+<path class="bk-line" d="M421,66 H435.5 V66 H450"/>
+<path class="bk-line" d="M421,186 H435.5 V186 H450"/>
+<text class="bk-s" x="214" y="42">W</text>
+<text class="bk-s" x="214" y="82">W</text>
+<text class="bk-s" x="214" y="162">L</text>
+<text class="bk-s" x="214" y="202">L</text>
+</svg></div>
+    <div class="recap" style="margin-top:12px;">
+      <p>The toilet bowl runs backwards in round one. The losers move on to the game for the 1.01 and 1.02, and the winners play for the 1.03 and 1.04. That second game runs the normal way: the winner gets the 1.03. Nic owns Nic's own 1st again, so a loss to Ryan this week would put Nic in the last-place game, with the 1.01 and the punishment both on the line. Ryan's lineup projects 110.1 if Ryan sets one, which Ryan hasn't done since Week 5.</p>
+    </div>
+  </section>
+
+  <section class="sec-root">
+    <h2>📣 Who to Root For</h2>
+    <p class="subtitle" style="margin:0 0 12px;">Six owners hold someone else's 2027 1st or 2nd. The draft is linear, so a 2nd goes in the same order as the 1st: the team that gets the 1.01 also has the 2.01. Playoff teams pick by finish, so the champion picks last.</p>
+    <div class="rt-grid">
+      <div class="rt-card">
+        <div class="rt-when">Week 15 · Round one</div>
+        <div class="rt-title">Jack vs. Joe</div>
+        <ul class="nm-list">
+          <li><strong>For Joe:</strong> Ryan, who owns Jack's 1st, and the commissioner, who owns Jack's 2nd. Every round Jack wins pushes both picks later.</li>
+          <li>Jack's 1st lands at the 1.07 on average. A loss to Joe would make it the 1.05 or 1.06.</li>
+        </ul>
+      </div>
+      <div class="rt-card">
+        <div class="rt-when">Week 15 · Toilet bowl</div>
+        <div class="rt-title">Ryan vs. Nic</div>
+        <ul class="nm-list">
+          <li><strong>For Ryan:</strong> Will, who owns Nic's 2nd. A Nic loss sends Nic to the last-place game and puts the 2.01 in play.</li>
+          <li><strong>For Nic:</strong> Joe, who owns Ryan's 2nd. If Ryan loses twice, that's the 2.01.</li>
+          <li>Will and Joe want opposite results here, and the 1.01 is riding on it.</li>
+        </ul>
+      </div>
+      <div class="rt-card">
+        <div class="rt-when">Week 15 · Toilet bowl</div>
+        <div class="rt-title">Wimmer vs. Will</div>
+        <ul class="nm-list">
+          <li><strong>For Will:</strong> Nic, who owns Wimmer's 2nd. Wimmer losing twice makes it the 2.01.</li>
+          <li>Will has no outside picks riding on it, just Will's own: a round-one loss is the only way to the 1.01 or 1.02.</li>
+        </ul>
+      </div>
+      <div class="rt-card">
+        <div class="rt-when">Week 16 · Semifinals</div>
+        <div class="rt-title">Steve and Nick</div>
+        <ul class="nm-list">
+          <li><strong>Against Steve:</strong> Wimmer, who owns Steve's 1st and 2nd. Steve wins the title half the time, which makes those picks the 1.10 and 2.10. Every Steve loss is worth something to Wimmer.</li>
+          <li><strong>Against Nick:</strong> Nic, who owns Nick's 1st, and Joe, who owns Nick's 2nd. If Joe and Nick both make the final, Joe gets to root for Joe and against Nick at the same time.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nm-footnote">The commissioner vs. Brandon is the one round-one game with no outside picks riding on it. Only the two of them care, which is plenty.</p>
+  </section>
+
+  <section class="sec-blue">
+    <h2>⚔️ This Week — Matchups</h2>
+    <div class="matchup">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9488.jpg" alt="Jaxon Smith-Njigba" onerror="this.style.visibility='hidden'">
+      <div class="matchup-body">
+        <div><strong>The DynaSteve</strong> def. Fuck them picks <span class="score">228.72 – 146.74</span></div>
+        <div class="matchup-topscorer">Jaxon Smith-Njigba · 42.1 pts (The DynaSteve)</div>
+        <div class="note">The 1 and 2 seeds, playing for nothing but pride, and Steve took it 228.72 to 146.74, the highest score of the week. Jaxon Smith-Njigba had 42.1, Matthew Golden 25.4 and Travis Kelce 23.0. Nick started DeVonta Smith in a 27-0 Eagles loss (0.0) and Emmett Johnson (0.4). Steve finishes 26-2 and Nick 21-7, and both sit out round one.</div>
+      </div>
+    </div>
+    <div class="matchup">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/8112.jpg" alt="Drake London" onerror="this.style.visibility='hidden'">
+      <div class="matchup-body">
+        <div><strong>Dianna's DoubleDeez</strong> def. Jaxson Eat My Dartbox <span class="score">185.82 – 53.68</span></div>
+        <div class="matchup-topscorer">Drake London · 26.6 pts (Dianna's DoubleDeez)</div>
+        <div class="note">The commissioner needed the median to be safe and cleared it easily: 185.82, the fourth-best score of the week. Drake London scored 26.6, Carnell Tate 23.2 and Chase Brown 21.0. Wimmer set a partial lineup this time, seven players including Joe Burrow and Saquon Barkley, and scored 53.68. The commissioner finishes 14-14, in the playoffs as the 6 seed.</div>
+      </div>
+    </div>
+    <div class="matchup">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4984.jpg" alt="Josh Allen" onerror="this.style.visibility='hidden'">
+      <div class="matchup-body">
+        <div><strong>CuckyBucky&KingGordonII</strong> def. Ashton Bottom Jeantys <span class="score">186.22 – 157.34</span></div>
+        <div class="matchup-topscorer">Josh Allen · 35.14 pts (CuckyBucky&KingGordonII)</div>
+        <div class="note">Nic did everything Nic could: 186.22, a win over Brandon and a median win. Josh Allen scored 35.14, Bryce Young 28.18 in a 52-point Panthers game, Chris Olave 27.6, and Raheim Sanders 22.7 after being picked up Sunday morning. Joe and the commissioner both won twice too, so Nic finishes 13-15, a game out. Brandon lost and still moved up to the 3 seed, and that was settled on Monday night. Jack was at 152.88 and holding the last median spot with Brenton Strange left to play. Brandon was at 150.14 with Trevor Lawrence. Lawrence scored 7.2, Strange scored 0.0, and Brandon passed Jack for the median win. Lawrence reported concussion symptoms after the game.</div>
+      </div>
+    </div>
+    <div class="matchup">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7594.jpg" alt="Chuba Hubbard" onerror="this.style.visibility='hidden'">
+      <div class="matchup-body">
+        <div><strong>Tucking DicK</strong> def. Sun God's Chosen People <span class="score">187.3 – 152.88</span></div>
+        <div class="matchup-topscorer">Chuba Hubbard · 39.5 pts (Tucking DicK)</div>
+        <div class="note">Joe needed one win and got two. Chuba Hubbard scored 39.5 in the Panthers' 52-35 win, and Jordan Love added 29.28 on Sunday night. Joe finishes 14-14, the 5 seed on points, and gets Jack again in round one. Jack lost twice: once to Joe and once to the median, by 2.23 points, with Brenton Strange's Monday-night zero. That was the difference between the 3 seed and the 4.</div>
+      </div>
+    </div>
+    <div class="matchup">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/6797.jpg" alt="Justin Herbert" onerror="this.style.visibility='hidden'">
+      <div class="matchup-body">
+        <div><strong>Bill Cosby-Merritt</strong> def. 123 Packers <span class="score">143.16 – 32.58</span></div>
+        <div class="matchup-topscorer">Justin Herbert · 32.58 pts (123 Packers)</div>
+        <div class="note">Ryan started one player. It was Justin Herbert, who scored 32.58 in a 41-18 Chargers win, the most Ryan's team has scored since Week 5. Will won anyway, 143.16 to 32.58, with Jameson Williams at 31.5 and Anthony Richardson at 26.5. Richardson's points came in the Colts' 27-0 win in Philadelphia, against Will's own Eagles. Will finishes 11-17. Ryan finishes 3-25, last on points by 81, and is the 10 seed in the toilet bowl.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-green">
+    <h2>🔥 Top Performances</h2>
+    <div class="player-card">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9488.jpg" alt="Jaxon Smith-Njigba" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>Jaxon Smith-Njigba</strong><span>42.1</span></div>
+        <div class="player-meta">The DynaSteve · in the 1 vs. 2 seed game</div>
+      </div>
+    </div>
+    <div class="player-card">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7594.jpg" alt="Chuba Hubbard" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>Chuba Hubbard</strong><span>39.5</span></div>
+        <div class="player-meta">Tucking DicK · Panthers 52, Saints 35</div>
+      </div>
+    </div>
+    <div class="player-card">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4984.jpg" alt="Josh Allen" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>Josh Allen</strong><span>35.14</span></div>
+        <div class="player-meta">CuckyBucky&KingGordonII · 40-37 win in Green Bay</div>
+      </div>
+    </div>
+    <div class="player-card">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/6797.jpg" alt="Justin Herbert" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>Justin Herbert</strong><span>32.58</span></div>
+        <div class="player-meta">123 Packers · the only player Ryan started</div>
+      </div>
+    </div>
+    <div class="player-card">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/8148.jpg" alt="Jameson Williams" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>Jameson Williams</strong><span>31.5</span></div>
+        <div class="player-meta">Bill Cosby-Merritt</div>
+      </div>
+    </div>
+    <div class="player-card" style="margin-top:4px; padding-top:12px; border-top:1px dashed var(--border);">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7525.jpg" alt="DeVonta Smith" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>DeVonta Smith</strong> <span class="move-down">0</span></div>
+        <div class="player-meta">Fuck them picks · dud of the week, the Eagles were shut out 27-0 at home</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-purple">
+    <h2>🔄 Notable Moves</h2>
+    <div class="nm-group">
+      <p class="nm-label">Trades</p>
+      <div class="player-card nm-card">
+        <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/13287.jpg" alt="Jeremiyah Love" onerror="this.style.visibility='hidden'">
+        <div class="player-info">
+          <div class="player-name-line"><strong>Nic buys back the 1st</strong><span class="nm-tag trade">Trade</span></div>
+          <div class="player-meta">CuckyBucky&amp;KingGordonII and 123 Packers · Monday, 8:05 PM ET</div>
+          <div class="nm-swap">
+            <div><span class="nm-side">Nic gets</span>Bhayshul Tuten (RB)<br>2027 1st (Nic's own)<br>2027 2nd (Wimmer's)</div>
+            <div><span class="nm-side">Ryan gets</span>Jeremiyah Love (RB)<br>2027 3rd (Jack's)<br>2028 3rd (Ryan's own)</div>
+          </div>
+          <div class="nm-take">Nic got Love with the pick that came out of last year's tank. Ten minutes before Monday night kickoff, with the playoffs already out of reach, Nic sent Love and two 3rds to this year's tanker for Nic's own 2027 1st, Wimmer's 2nd and Tuten, who has outscored Love 169.7 to 53.4 this season. Ryan adds another young running back to the rebuild.</div>
+        </div>
+      </div>
+    </div>
+    <div class="nm-group">
+      <p class="nm-label">Injury report</p>
+      <div class="player-card nm-card">
+        <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7523.jpg" alt="Trevor Lawrence" onerror="this.style.visibility='hidden'">
+        <div class="player-info">
+          <div class="player-name-line"><strong>Trevor Lawrence</strong><span class="nm-tag q">Concussion</span></div>
+          <div class="player-meta">QB · Ashton Bottom Jeantys · JAX</div>
+          <div class="nm-take">Entered the concussion protocol after Monday night's 27-9 win over Pittsburgh. It's his third concussion, and his status for Sunday at Houston is in doubt. Brandon starts two quarterbacks, so the options next to Baker Mayfield are Mason Rudolph, Tommy DeVito and Kedon Slovis.</div>
+        </div>
+      </div>
+    </div>
+    <div class="nm-group">
+      <p class="nm-label">Waiver wire</p>
+      <ul class="nm-list">
+        <li>Nic picked up Raheim Sanders on Sunday morning, cutting Spencer Rattler, and started him: 22.7 points. Nic also added Isiah Pacheco and Xavier Restrepo.</li>
+        <li>Joe changed kickers again, Brandon McManus out and Jason Sanders in, and added Audric Estime.</li>
+        <li>Brandon cut DJ Giddens on Thursday and picked him back up on Sunday.</li>
+        <li>The commissioner swapped Ameer Abdullah for Jaylen Wright. Jack added kicker Spencer Shrader (7.0).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec-retro">
+    <h2>📊 How the Rankings Did</h2>
+    <p class="subtitle" style="margin:0 0 12px;">Fourteen weeks of power rankings against the six teams that made it. Each cell is that week's rank. Green means a top-6 rank for a team that made the playoffs, red means a top-6 rank for a team that didn't. Teams are listed by final seed, and the dashed line is the playoff cut.</p>
+    <div class="table-scroll">
+    <table class="rr-table">
+      <tr><th>Team</th><th class="num">1</th><th class="num">2</th><th class="num">3</th><th class="num">4</th><th class="num">5</th><th class="num">6</th><th class="num">7</th><th class="num">8</th><th class="num">9</th><th class="num">10</th><th class="num">11</th><th class="num">12</th><th class="num">13</th><th class="num">14</th><th class="num">Seed</th></tr>
+      <tr><td>The DynaSteve</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num rr-in">1</td><td class="num"><strong>1</strong></td></tr>
+      <tr><td>Fuck them picks</td><td class="num ">7</td><td class="num rr-in">6</td><td class="num rr-in">4</td><td class="num rr-in">3</td><td class="num rr-in">4</td><td class="num rr-in">3</td><td class="num rr-in">3</td><td class="num rr-in">4</td><td class="num rr-in">3</td><td class="num rr-in">3</td><td class="num rr-in">3</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num"><strong>2</strong></td></tr>
+      <tr><td>Ashton Bottom Jeantys</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">2</td><td class="num rr-in">3</td><td class="num rr-in">3</td><td class="num rr-in">3</td><td class="num"><strong>3</strong></td></tr>
+      <tr><td>Sun God's Chosen People</td><td class="num rr-in">4</td><td class="num rr-in">5</td><td class="num ">7</td><td class="num ">8</td><td class="num rr-in">6</td><td class="num ">7</td><td class="num rr-in">4</td><td class="num rr-in">3</td><td class="num rr-in">5</td><td class="num rr-in">4</td><td class="num rr-in">4</td><td class="num rr-in">4</td><td class="num rr-in">4</td><td class="num rr-in">4</td><td class="num"><strong>4</strong></td></tr>
+      <tr><td>Tucking DicK</td><td class="num rr-in">3</td><td class="num rr-in">3</td><td class="num rr-in">3</td><td class="num rr-in">5</td><td class="num rr-in">5</td><td class="num rr-in">6</td><td class="num ">8</td><td class="num rr-in">6</td><td class="num ">8</td><td class="num ">8</td><td class="num ">8</td><td class="num ">8</td><td class="num rr-in">5</td><td class="num rr-in">6</td><td class="num"><strong>5</strong></td></tr>
+      <tr class="wi-cut"><td>Dianna's DoubleDeez</td><td class="num ">9</td><td class="num ">9</td><td class="num ">8</td><td class="num rr-in">6</td><td class="num ">7</td><td class="num rr-in">5</td><td class="num rr-in">6</td><td class="num ">7</td><td class="num rr-in">6</td><td class="num rr-in">6</td><td class="num ">7</td><td class="num rr-in">6</td><td class="num ">7</td><td class="num ">8</td><td class="num"><strong>6</strong></td></tr>
+      <tr><td>CuckyBucky&amp;KingGordonII</td><td class="num rr-out">5</td><td class="num ">7</td><td class="num ">9</td><td class="num ">10</td><td class="num ">8</td><td class="num rr-out">4</td><td class="num ">7</td><td class="num rr-out">5</td><td class="num rr-out">4</td><td class="num ">7</td><td class="num rr-out">6</td><td class="num ">7</td><td class="num ">8</td><td class="num rr-out">5</td><td class="num"><strong>7</strong></td></tr>
+      <tr><td>Bill Cosby-Merritt</td><td class="num rr-out">6</td><td class="num rr-out">4</td><td class="num rr-out">6</td><td class="num rr-out">4</td><td class="num rr-out">3</td><td class="num ">8</td><td class="num rr-out">5</td><td class="num ">8</td><td class="num ">7</td><td class="num rr-out">5</td><td class="num rr-out">5</td><td class="num rr-out">5</td><td class="num rr-out">6</td><td class="num ">7</td><td class="num"><strong>8</strong></td></tr>
+      <tr><td>Jaxson Eat My Dartbox</td><td class="num ">10</td><td class="num ">10</td><td class="num ">10</td><td class="num ">9</td><td class="num ">10</td><td class="num ">9</td><td class="num ">9</td><td class="num ">10</td><td class="num ">10</td><td class="num ">9</td><td class="num ">9</td><td class="num ">10</td><td class="num ">10</td><td class="num ">9</td><td class="num"><strong>9</strong></td></tr>
+      <tr><td>123 Packers</td><td class="num ">8</td><td class="num ">8</td><td class="num rr-out">5</td><td class="num ">7</td><td class="num ">9</td><td class="num ">10</td><td class="num ">10</td><td class="num ">9</td><td class="num ">9</td><td class="num ">10</td><td class="num ">10</td><td class="num ">9</td><td class="num ">9</td><td class="num ">10</td><td class="num"><strong>10</strong></td></tr>
+      <tr class="rr-hits"><td>Right (of 6)</td><td class="num">4</td><td class="num">5</td><td class="num">4</td><td class="num">5</td><td class="num">5</td><td class="num">5</td><td class="num">5</td><td class="num">5</td><td class="num">5</td><td class="num">5</td><td class="num">4</td><td class="num">5</td><td class="num">5</td><td class="num">5</td><td></td></tr>
+    </table>
+    </div>
+    <div class="recap" style="margin-top:12px;">
+      <p><strong>The rankings got four or five of the six right every single week, and never all six.</strong> Steve was #1 for all 14 weeks and Brandon was top three for all 14. The miss that kept coming back was Will: Bill Cosby-Merritt was in the top six for 10 of the 14 weeks on roster strength and finished 8th. The commissioner was the playoff team the rankings liked least, in the top six for only 6 weeks, and Joe spent the middle of the season at #8 before getting in.</p>
+    </div>
 <div class="rank-chart-card">
   <p class="rank-chart-title">Power Ranking — Week by Week</p>
   
@@ -616,176 +972,6 @@
   </div>
   </div>
 </div>
-  </section>
-
-  <section class="sec-playoffs">
-    <h2>🏆 The Bracket</h2>
-    <p class="subtitle" style="margin:0 0 10px;">Round one is Week 15, the semifinals are Week 16 and the championship is Week 17. Projections are Sleeper's, for each team's best healthy lineup this week.</p>
-    <p class="nm-label">Round one</p>
-    <div class="vs-card">
-      <div class="vs-team"><strong>#3 Ashton Bottom Jeantys</strong><span>18-10 · projected 177.1</span></div>
-      <div class="vs-mid">vs</div>
-      <div class="vs-team"><strong>#6 Dianna's DoubleDeez</strong><span>14-14 · projected 163.5</span></div>
-    </div>
-    <div class="recap" style="margin:10px 0 16px;">
-      <p>The commissioner against Brandon. Brandon's lineup projects about 13 points better, but that projection still has Trevor Lawrence in it, and Lawrence is in the concussion protocol. If he can't play, the spot next to Baker Mayfield goes to Mason Rudolph, Tommy DeVito or Kedon Slovis. Rudolph is the best bet (15.1 projected against Baltimore), and that version of Brandon's lineup projects 173.2. The commissioner's path is the receivers: Drake London, Carnell Tate and Zay Flowers scored 68.6 together this week.</p>
-    </div>
-    <div class="vs-card">
-      <div class="vs-team"><strong>#4 Sun God's Chosen People</strong><span>17-11 · projected 181.4</span></div>
-      <div class="vs-mid">vs</div>
-      <div class="vs-team"><strong>#5 Tucking DicK</strong><span>14-14 · projected 165.8</span></div>
-    </div>
-    <div class="recap" style="margin:10px 0 16px;">
-      <p>A rematch of this week, when Joe won 187.3 to 152.88. On paper it's Jack's game: a 16-point edge in projections, and 94 more points than Joe over the season. Joe is the hotter team right now, with 176.66 and 187.3 the last two weeks.</p>
-    </div>
-    <p class="nm-take" style="margin:0 0 18px;"><strong>Byes:</strong> Steve gets the Jack and Joe winner in Week 16. Nick gets the winner of the commissioner and Brandon. Steve and Nick are on opposite sides of the bracket, so this week's 228.72 to 146.74 game could come back as the final.</p>
-    <p class="nm-label">Toilet bowl</p>
-    <p class="nm-take" style="margin:0 0 10px;">The bottom four, over two weeks. The two teams that lose this week play each other in Week 16, and whoever loses twice is the king of last place: the punishment, and the 1.01.</p>
-    <div class="vs-card">
-      <div class="vs-team"><strong>#7 CuckyBucky&amp;<wbr>KingGordonII</strong><span>13-15 · projected 172.4</span></div>
-      <div class="vs-mid">vs</div>
-      <div class="vs-team"><strong>#10 123 Packers</strong><span>3-25 · projected 112.1</span></div>
-    </div>
-    <div class="recap" style="margin:10px 0 16px;">
-      <p>Nic and Ryan, a day after their trade. Nic owns Nic's own 1st again, which makes this a strange week. A win takes the 1.01 off the table. Two losses mean the punishment and the 1.01, both Nic's. Ryan's projection assumes a full lineup, something Ryan hasn't set since Week 5. This week Ryan started one player.</p>
-    </div>
-    <div class="vs-card">
-      <div class="vs-team"><strong>#8 Bill Cosby-Merritt</strong><span>11-17 · projected 145.4</span></div>
-      <div class="vs-mid">vs</div>
-      <div class="vs-team"><strong>#9 Jaxson Eat My Dartbox</strong><span>3-25 · projected 144.2</span></div>
-    </div>
-    <div class="recap" style="margin:10px 0 16px;">
-      <p>The closest projection on the board, if Wimmer fills out a lineup. Joe Burrow, Tee Higgins and Tyler Warren are all on the roster, and Wimmer started seven players this week. Will pulled the lineup in Week 13 and put up 143.16 in Week 14, so there's no telling which Will shows up. Nic has a stake here too, since Wimmer's 2027 2nd is Nic's now.</p>
-    </div>
-  </section>
-
-  <section class="sec-blue">
-    <h2>⚔️ This Week — Matchups</h2>
-    <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9488.jpg" alt="Jaxon Smith-Njigba" onerror="this.style.visibility='hidden'">
-      <div class="matchup-body">
-        <div><strong>The DynaSteve</strong> def. Fuck them picks <span class="score">228.72 – 146.74</span></div>
-        <div class="matchup-topscorer">Jaxon Smith-Njigba · 42.1 pts (The DynaSteve)</div>
-        <div class="note">The 1 and 2 seeds, playing for nothing but pride, and Steve took it 228.72 to 146.74, the highest score of the week. Jaxon Smith-Njigba had 42.1, Matthew Golden 25.4 and Travis Kelce 23.0. Nick started DeVonta Smith in a 27-0 Eagles loss (0.0) and Emmett Johnson (0.4). Steve finishes 26-2 and Nick 21-7, and both sit out round one.</div>
-      </div>
-    </div>
-    <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/8112.jpg" alt="Drake London" onerror="this.style.visibility='hidden'">
-      <div class="matchup-body">
-        <div><strong>Dianna's DoubleDeez</strong> def. Jaxson Eat My Dartbox <span class="score">185.82 – 53.68</span></div>
-        <div class="matchup-topscorer">Drake London · 26.6 pts (Dianna's DoubleDeez)</div>
-        <div class="note">The commissioner needed the median to be safe and cleared it easily: 185.82, the fourth-best score of the week. Drake London scored 26.6, Carnell Tate 23.2 and Chase Brown 21.0. Wimmer set a partial lineup this time, seven players including Joe Burrow and Saquon Barkley, and scored 53.68. The commissioner finishes 14-14, in the playoffs as the 6 seed.</div>
-      </div>
-    </div>
-    <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4984.jpg" alt="Josh Allen" onerror="this.style.visibility='hidden'">
-      <div class="matchup-body">
-        <div><strong>CuckyBucky&KingGordonII</strong> def. Ashton Bottom Jeantys <span class="score">186.22 – 157.34</span></div>
-        <div class="matchup-topscorer">Josh Allen · 35.14 pts (CuckyBucky&KingGordonII)</div>
-        <div class="note">Nic did everything Nic could: 186.22, a win over Brandon and a median win. Josh Allen scored 35.14, Bryce Young 28.18 in a 52-point Panthers game, Chris Olave 27.6, and Raheim Sanders 22.7 after being picked up Sunday morning. Joe and the commissioner both won twice too, so Nic finishes 13-15, a game out. Brandon lost and still moved up to the 3 seed, and that was settled on Monday night. Jack was at 152.88 and holding the last median spot with Brenton Strange left to play. Brandon was at 150.14 with Trevor Lawrence. Lawrence scored 7.2, Strange scored 0.0, and Brandon passed Jack for the median win. Lawrence reported concussion symptoms after the game.</div>
-      </div>
-    </div>
-    <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7594.jpg" alt="Chuba Hubbard" onerror="this.style.visibility='hidden'">
-      <div class="matchup-body">
-        <div><strong>Tucking DicK</strong> def. Sun God's Chosen People <span class="score">187.3 – 152.88</span></div>
-        <div class="matchup-topscorer">Chuba Hubbard · 39.5 pts (Tucking DicK)</div>
-        <div class="note">Joe needed one win and got two. Chuba Hubbard scored 39.5 in the Panthers' 52-35 win, and Jordan Love added 29.28 on Sunday night. Joe finishes 14-14, the 5 seed on points, and gets Jack again in round one. Jack lost twice: once to Joe and once to the median, by 2.23 points, with Brenton Strange's Monday-night zero. That was the difference between the 3 seed and the 4.</div>
-      </div>
-    </div>
-    <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/6797.jpg" alt="Justin Herbert" onerror="this.style.visibility='hidden'">
-      <div class="matchup-body">
-        <div><strong>Bill Cosby-Merritt</strong> def. 123 Packers <span class="score">143.16 – 32.58</span></div>
-        <div class="matchup-topscorer">Justin Herbert · 32.58 pts (123 Packers)</div>
-        <div class="note">Ryan started one player. It was Justin Herbert, who scored 32.58 in a 41-18 Chargers win, the most Ryan's team has scored since Week 5. Will won anyway, 143.16 to 32.58, with Jameson Williams at 31.5 and Anthony Richardson at 26.5. Richardson's points came in the Colts' 27-0 win in Philadelphia, against Will's own Eagles. Will finishes 11-17. Ryan finishes 3-25, last on points by 81, and is the 10 seed in the toilet bowl.</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec-green">
-    <h2>🔥 Top Performances</h2>
-    <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9488.jpg" alt="Jaxon Smith-Njigba" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>Jaxon Smith-Njigba</strong><span>42.1</span></div>
-        <div class="player-meta">The DynaSteve · in the 1 vs. 2 seed game</div>
-      </div>
-    </div>
-    <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7594.jpg" alt="Chuba Hubbard" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>Chuba Hubbard</strong><span>39.5</span></div>
-        <div class="player-meta">Tucking DicK · Panthers 52, Saints 35</div>
-      </div>
-    </div>
-    <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4984.jpg" alt="Josh Allen" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>Josh Allen</strong><span>35.14</span></div>
-        <div class="player-meta">CuckyBucky&KingGordonII · 40-37 win in Green Bay</div>
-      </div>
-    </div>
-    <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/6797.jpg" alt="Justin Herbert" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>Justin Herbert</strong><span>32.58</span></div>
-        <div class="player-meta">123 Packers · the only player Ryan started</div>
-      </div>
-    </div>
-    <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/8148.jpg" alt="Jameson Williams" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>Jameson Williams</strong><span>31.5</span></div>
-        <div class="player-meta">Bill Cosby-Merritt</div>
-      </div>
-    </div>
-    <div class="player-card" style="margin-top:4px; padding-top:12px; border-top:1px dashed var(--border);">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7525.jpg" alt="DeVonta Smith" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>DeVonta Smith</strong> <span class="move-down">0</span></div>
-        <div class="player-meta">Fuck them picks · dud of the week, the Eagles were shut out 27-0 at home</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec-purple">
-    <h2>🔄 Notable Moves</h2>
-    <div class="nm-group">
-      <p class="nm-label">Trades</p>
-      <div class="player-card nm-card">
-        <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/13287.jpg" alt="Jeremiyah Love" onerror="this.style.visibility='hidden'">
-        <div class="player-info">
-          <div class="player-name-line"><strong>Nic buys back the 1st</strong><span class="nm-tag trade">Trade</span></div>
-          <div class="player-meta">CuckyBucky&amp;KingGordonII and 123 Packers · Monday, 8:05 PM ET</div>
-          <div class="nm-swap">
-            <div><span class="nm-side">Nic gets</span>Bhayshul Tuten (RB)<br>2027 1st (Nic's own)<br>2027 2nd (Wimmer's)</div>
-            <div><span class="nm-side">Ryan gets</span>Jeremiyah Love (RB)<br>2027 3rd (Jack's)<br>2028 3rd (Ryan's own)</div>
-          </div>
-          <div class="nm-take">Nic got Love with the pick that came out of last year's tank. Ten minutes before Monday night kickoff, with the playoffs already out of reach, Nic sent Love and two 3rds to this year's tanker for Nic's own 2027 1st, Wimmer's 2nd and Tuten, who has outscored Love 169.7 to 53.4 this season. Ryan adds another young running back to the rebuild.</div>
-        </div>
-      </div>
-    </div>
-    <div class="nm-group">
-      <p class="nm-label">Injury report</p>
-      <div class="player-card nm-card">
-        <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7523.jpg" alt="Trevor Lawrence" onerror="this.style.visibility='hidden'">
-        <div class="player-info">
-          <div class="player-name-line"><strong>Trevor Lawrence</strong><span class="nm-tag q">Concussion</span></div>
-          <div class="player-meta">QB · Ashton Bottom Jeantys · JAX</div>
-          <div class="nm-take">Entered the concussion protocol after Monday night's 27-9 win over Pittsburgh. It's his third concussion, and his status for Sunday at Houston is in doubt. Brandon starts two quarterbacks, so the options next to Baker Mayfield are Mason Rudolph, Tommy DeVito and Kedon Slovis.</div>
-        </div>
-      </div>
-    </div>
-    <div class="nm-group">
-      <p class="nm-label">Waiver wire</p>
-      <ul class="nm-list">
-        <li>Nic picked up Raheim Sanders on Sunday morning, cutting Spencer Rattler, and started him: 22.7 points. Nic also added Isiah Pacheco and Xavier Restrepo.</li>
-        <li>Joe changed kickers again, Brandon McManus out and Jason Sanders in, and added Audric Estime.</li>
-        <li>Brandon cut DJ Giddens on Thursday and picked him back up on Sunday.</li>
-        <li>The commissioner swapped Ameer Abdullah for Jaylen Wright. Jack added kicker Spencer Shrader (7.0).</li>
-      </ul>
-    </div>
   </section>
 
   <section class="sec-up">
