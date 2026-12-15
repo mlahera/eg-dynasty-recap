@@ -278,11 +278,12 @@
   .nm-list li + li { margin-top: 4px; }
   .nm-footnote { margin: 14px 0 0; font-size: 0.78rem; color: var(--muted); }
   section.sec-next { --section-accent: var(--down); }
-  .vs-card { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; }
+  .vs-card { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 8px; align-items: center; }
   .vs-team { border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; }
-  .vs-team strong { display: block; font-size: 0.88rem; line-height: 1.3; }
+  .vs-team strong { display: block; font-size: 0.88rem; line-height: 1.3; overflow-wrap: anywhere; }
   .vs-team span { display: block; font-size: 0.72rem; color: var(--muted); margin-top: 4px; }
   .vs-mid { font-weight: 800; color: var(--section-accent); }
+  section.sec-playoffs { --section-accent: var(--acc-gold); }
   section.sec-whatif { --section-accent: var(--acc-gold); }
   .wi-table td:nth-child(2) { white-space: normal; }
   .wi-table tr.wi-cut td { border-bottom: 2px dashed var(--section-accent); }
@@ -382,7 +383,7 @@
 
   <div class="hero-banner">
     <h1>🏈 EG Dynasty — Weekly Recap</h1>
-    <div class="meta">10-team PPR Superflex dynasty · Week 13 · Updated every Tuesday morning</div>
+    <div class="meta">10-team PPR Superflex dynasty · Week 14 · Updated every Tuesday morning</div>
   </div>
 
   <section class="sec-gold">
@@ -391,19 +392,19 @@
     <div class="table-scroll">
     <table>
       <tr><th>#</th><th>Team</th><th>Record</th><th class="num">Score</th><th class="num">Roster Pts</th><th class="num">ROS Proj</th><th>Move</th></tr>
-      <tr class="top-rank"><td class="rank">1</td><td>The DynaSteve</td><td>24-2</td><td class="num">1.000</td><td class="num">3734.4</td><td class="num">1.3K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">2</td><td>Fuck them picks</td><td>21-5</td><td class="num">.698</td><td class="num">3352.1</td><td class="num">1.0K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">3</td><td>Ashton Bottom Jeantys</td><td>17-9</td><td class="num">.690</td><td class="num">3287.3</td><td class="num">1.1K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">4</td><td>Sun God's Chosen People</td><td>17-9</td><td class="num">.567</td><td class="num">3168.0</td><td class="num">1.0K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">5</td><td>Tucking DicK</td><td>12-14</td><td class="num">.497</td><td class="num">2969.9</td><td class="num">1.0K</td><td class="move-up">▲3</td></tr>
-      <tr><td class="rank">6</td><td>Bill Cosby-Merritt</td><td>10-16</td><td class="num">.486</td><td class="num">3093.3</td><td class="num">1.1K</td><td class="move-down">▼1</td></tr>
-      <tr><td class="rank">7</td><td>Dianna's DoubleDeez</td><td>12-14</td><td class="num">.472</td><td class="num">2974.0</td><td class="num">1.0K</td><td class="move-down">▼1</td></tr>
-      <tr><td class="rank">8</td><td>CuckyBucky&KingGordonII</td><td>11-15</td><td class="num">.454</td><td class="num">2837.4</td><td class="num">1.1K</td><td class="move-down">▼1</td></tr>
-      <tr><td class="rank">9</td><td>123 Packers</td><td>3-23</td><td class="num">.028</td><td class="num">2492.2</td><td class="num">0.8K</td><td class="move-same">–</td></tr>
-      <tr><td class="rank">10</td><td>Jaxson Eat My Dartbox</td><td>3-23</td><td class="num">.007</td><td class="num">2494.5</td><td class="num">0.8K</td><td class="move-same">–</td></tr>
+      <tr class="top-rank"><td class="rank">1</td><td>The DynaSteve</td><td>26-2</td><td class="num">1.000</td><td class="num">4037.0</td><td class="num">1.0K</td><td class="move-same">–</td></tr>
+      <tr><td class="rank">2</td><td>Fuck them picks</td><td>21-7</td><td class="num">.682</td><td class="num">3544.1</td><td class="num">0.8K</td><td class="move-same">–</td></tr>
+      <tr><td class="rank">3</td><td>Ashton Bottom Jeantys</td><td>18-10</td><td class="num">.681</td><td class="num">3482.6</td><td class="num">0.9K</td><td class="move-same">–</td></tr>
+      <tr><td class="rank">4</td><td>Sun God's Chosen People</td><td>17-11</td><td class="num">.616</td><td class="num">3470.2</td><td class="num">0.8K</td><td class="move-same">–</td></tr>
+      <tr><td class="rank">5</td><td>CuckyBucky&KingGordonII</td><td>13-15</td><td class="num">.557</td><td class="num">3195.3</td><td class="num">0.9K</td><td class="move-up">▲3</td></tr>
+      <tr><td class="rank">6</td><td>Tucking DicK</td><td>14-14</td><td class="num">.551</td><td class="num">3366.4</td><td class="num">0.8K</td><td class="move-down">▼1</td></tr>
+      <tr><td class="rank">7</td><td>Bill Cosby-Merritt</td><td>11-17</td><td class="num">.529</td><td class="num">3436.3</td><td class="num">0.8K</td><td class="move-down">▼1</td></tr>
+      <tr><td class="rank">8</td><td>Dianna's DoubleDeez</td><td>14-14</td><td class="num">.487</td><td class="num">3231.3</td><td class="num">0.8K</td><td class="move-down">▼1</td></tr>
+      <tr><td class="rank">9</td><td>Jaxson Eat My Dartbox</td><td>3-25</td><td class="num">.027</td><td class="num">2680.5</td><td class="num">0.6K</td><td class="move-up">▲1</td></tr>
+      <tr><td class="rank">10</td><td>123 Packers</td><td>3-25</td><td class="num">.009</td><td class="num">2572.4</td><td class="num">0.6K</td><td class="move-down">▼1</td></tr>
     </table>
     </div>
-    <p style="margin-top:12px; font-size:0.9rem; line-height:1.55;"><strong>The DynaSteve</strong> is 24-2. Four teams are in: Steve, Fuck them picks (21-5), Ashton Bottom Jeantys and Sun God's Chosen People (both 17-9). One week left for the last two spots, and ties go to total points. <strong>The commissioner</strong> (12-14) plays Jaxson Eat My Dartbox, which should be a free win, so a median win clinches it. Even without the median, the commissioner is only out if Nic goes 2-0 and Joe wins at least once. <strong>Tucking DicK</strong> (12-14) plays Sun God's Chosen People and is in unless Joe goes 0-2 while Nic goes 2-0. <strong>CuckyBucky&KingGordonII</strong> (11-15) has to beat Ashton and the median, then needs Joe to go 0-2, or the commissioner to miss the median while Joe wins one. Nic is 33 points ahead of the commissioner on the tiebreaker. Bill Cosby-Merritt (10-16) is effectively out. In the rankings, Tucking DicK jumps three spots to #5 off two free wins.</p>
+    <p style="margin-top:12px; font-size:0.9rem; line-height:1.55;"><strong>The regular season is over.</strong> The DynaSteve finished 26-2 and is the 1 seed, and Fuck them picks (21-7) is the 2 seed. Both have a bye. Ashton Bottom Jeantys (18-10) is the 3 seed and Sun God's Chosen People (17-11) the 4. Tucking DicK and the commissioner both finished 14-14, and Joe gets the 5 seed on points. <strong>CuckyBucky&KingGordonII</strong> went 2-0 in the last week and still missed by a game at 13-15. This table ranks roster strength along with record, so it doesn't match the seeds. Nic jumps three spots to #5 with the second-best rest-of-season projection in the league, and the commissioner, the 6 seed, sits #8.</p>
 <div class="rank-chart-card">
   <p class="rank-chart-title">Power Ranking — Week by Week</p>
   
@@ -422,7 +423,7 @@
 <div class="rc-label" data-team-key="jaxson-eat-my-dartbox" tabindex="0" style="top:276px;height:30px;line-height:30px;" title="Jaxson Eat My Dartbox">Jaxson Eat My Dartbox</div>
     </div>
     <div class="rc-plot-wrap">
-      <svg viewBox="0 0 912.0 338" width="912.0" height="338" style="min-width:912.0px;">
+      <svg viewBox="0 0 988.0 338" width="988.0" height="338" style="min-width:988.0px;">
         <text class="rc-weeklabel" x="0.0" y="329" text-anchor="middle">Wk 1</text>
 <text class="rc-weeklabel" x="76.0" y="329" text-anchor="middle">Wk 2</text>
 <text class="rc-weeklabel" x="152.0" y="329" text-anchor="middle">Wk 3</text>
@@ -436,8 +437,9 @@
 <text class="rc-weeklabel" x="760.0" y="329" text-anchor="middle">Wk 11</text>
 <text class="rc-weeklabel" x="836.0" y="329" text-anchor="middle">Wk 12</text>
 <text class="rc-weeklabel" x="912.0" y="329" text-anchor="middle">Wk 13</text>
-<path class="rc-hit" data-team-key="the-dynasteve" d="M0.0,21.0 L76.0,21.0 L152.0,21.0 L228.0,21.0 L304.0,21.0 L380.0,21.0 L456.0,21.0 L532.0,21.0 L608.0,21.0 L684.0,21.0 L760.0,21.0 L836.0,21.0 L912.0,21.0"/>
-<path class="rc-line" data-team-key="the-dynasteve" d="M0.0,21.0 L76.0,21.0 L152.0,21.0 L228.0,21.0 L304.0,21.0 L380.0,21.0 L456.0,21.0 L532.0,21.0 L608.0,21.0 L684.0,21.0 L760.0,21.0 L836.0,21.0 L912.0,21.0"/>
+<text class="rc-weeklabel" x="988.0" y="329" text-anchor="middle">Wk 14</text>
+<path class="rc-hit" data-team-key="the-dynasteve" d="M0.0,21.0 L76.0,21.0 L152.0,21.0 L228.0,21.0 L304.0,21.0 L380.0,21.0 L456.0,21.0 L532.0,21.0 L608.0,21.0 L684.0,21.0 L760.0,21.0 L836.0,21.0 L912.0,21.0 L988.0,21.0"/>
+<path class="rc-line" data-team-key="the-dynasteve" d="M0.0,21.0 L76.0,21.0 L152.0,21.0 L228.0,21.0 L304.0,21.0 L380.0,21.0 L456.0,21.0 L532.0,21.0 L608.0,21.0 L684.0,21.0 L760.0,21.0 L836.0,21.0 L912.0,21.0 L988.0,21.0"/>
 <circle class="rc-dot" data-team-key="the-dynasteve" data-team="The DynaSteve" data-rank="1" data-week="1" cx="0.0" cy="21.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="the-dynasteve" data-team="The DynaSteve" data-rank="1" data-week="2" cx="76.0" cy="21.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="the-dynasteve" data-team="The DynaSteve" data-rank="1" data-week="3" cx="152.0" cy="21.0" r="4.5"/>
@@ -451,8 +453,9 @@
 <circle class="rc-dot" data-team-key="the-dynasteve" data-team="The DynaSteve" data-rank="1" data-week="11" cx="760.0" cy="21.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="the-dynasteve" data-team="The DynaSteve" data-rank="1" data-week="12" cx="836.0" cy="21.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="the-dynasteve" data-team="The DynaSteve" data-rank="1" data-week="13" cx="912.0" cy="21.0" r="4.5"/>
-<path class="rc-hit" data-team-key="ashton-bottom-jeantys" d="M0.0,51.0 L76.0,51.0 L152.0,51.0 L228.0,51.0 L304.0,51.0 L380.0,51.0 L456.0,51.0 L532.0,51.0 L608.0,51.0 L684.0,51.0 L760.0,51.0 L836.0,81.0 L912.0,81.0"/>
-<path class="rc-line" data-team-key="ashton-bottom-jeantys" d="M0.0,51.0 L76.0,51.0 L152.0,51.0 L228.0,51.0 L304.0,51.0 L380.0,51.0 L456.0,51.0 L532.0,51.0 L608.0,51.0 L684.0,51.0 L760.0,51.0 L836.0,81.0 L912.0,81.0"/>
+<circle class="rc-dot" data-team-key="the-dynasteve" data-team="The DynaSteve" data-rank="1" data-week="14" cx="988.0" cy="21.0" r="4.5"/>
+<path class="rc-hit" data-team-key="ashton-bottom-jeantys" d="M0.0,51.0 L76.0,51.0 L152.0,51.0 L228.0,51.0 L304.0,51.0 L380.0,51.0 L456.0,51.0 L532.0,51.0 L608.0,51.0 L684.0,51.0 L760.0,51.0 L836.0,81.0 L912.0,81.0 L988.0,81.0"/>
+<path class="rc-line" data-team-key="ashton-bottom-jeantys" d="M0.0,51.0 L76.0,51.0 L152.0,51.0 L228.0,51.0 L304.0,51.0 L380.0,51.0 L456.0,51.0 L532.0,51.0 L608.0,51.0 L684.0,51.0 L760.0,51.0 L836.0,81.0 L912.0,81.0 L988.0,81.0"/>
 <circle class="rc-dot" data-team-key="ashton-bottom-jeantys" data-team="Ashton Bottom Jeantys" data-rank="2" data-week="1" cx="0.0" cy="51.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="ashton-bottom-jeantys" data-team="Ashton Bottom Jeantys" data-rank="2" data-week="2" cx="76.0" cy="51.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="ashton-bottom-jeantys" data-team="Ashton Bottom Jeantys" data-rank="2" data-week="3" cx="152.0" cy="51.0" r="4.5"/>
@@ -466,8 +469,9 @@
 <circle class="rc-dot" data-team-key="ashton-bottom-jeantys" data-team="Ashton Bottom Jeantys" data-rank="2" data-week="11" cx="760.0" cy="51.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="ashton-bottom-jeantys" data-team="Ashton Bottom Jeantys" data-rank="3" data-week="12" cx="836.0" cy="81.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="ashton-bottom-jeantys" data-team="Ashton Bottom Jeantys" data-rank="3" data-week="13" cx="912.0" cy="81.0" r="4.5"/>
-<path class="rc-hit" data-team-key="tucking-dick" d="M0.0,81.0 L76.0,81.0 L152.0,81.0 L228.0,141.0 L304.0,141.0 L380.0,171.0 L456.0,231.0 L532.0,171.0 L608.0,231.0 L684.0,231.0 L760.0,231.0 L836.0,231.0 L912.0,141.0"/>
-<path class="rc-line" data-team-key="tucking-dick" d="M0.0,81.0 L76.0,81.0 L152.0,81.0 L228.0,141.0 L304.0,141.0 L380.0,171.0 L456.0,231.0 L532.0,171.0 L608.0,231.0 L684.0,231.0 L760.0,231.0 L836.0,231.0 L912.0,141.0"/>
+<circle class="rc-dot" data-team-key="ashton-bottom-jeantys" data-team="Ashton Bottom Jeantys" data-rank="3" data-week="14" cx="988.0" cy="81.0" r="4.5"/>
+<path class="rc-hit" data-team-key="tucking-dick" d="M0.0,81.0 L76.0,81.0 L152.0,81.0 L228.0,141.0 L304.0,141.0 L380.0,171.0 L456.0,231.0 L532.0,171.0 L608.0,231.0 L684.0,231.0 L760.0,231.0 L836.0,231.0 L912.0,141.0 L988.0,171.0"/>
+<path class="rc-line" data-team-key="tucking-dick" d="M0.0,81.0 L76.0,81.0 L152.0,81.0 L228.0,141.0 L304.0,141.0 L380.0,171.0 L456.0,231.0 L532.0,171.0 L608.0,231.0 L684.0,231.0 L760.0,231.0 L836.0,231.0 L912.0,141.0 L988.0,171.0"/>
 <circle class="rc-dot" data-team-key="tucking-dick" data-team="Tucking DicK" data-rank="3" data-week="1" cx="0.0" cy="81.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="tucking-dick" data-team="Tucking DicK" data-rank="3" data-week="2" cx="76.0" cy="81.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="tucking-dick" data-team="Tucking DicK" data-rank="3" data-week="3" cx="152.0" cy="81.0" r="4.5"/>
@@ -481,8 +485,9 @@
 <circle class="rc-dot" data-team-key="tucking-dick" data-team="Tucking DicK" data-rank="8" data-week="11" cx="760.0" cy="231.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="tucking-dick" data-team="Tucking DicK" data-rank="8" data-week="12" cx="836.0" cy="231.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="tucking-dick" data-team="Tucking DicK" data-rank="5" data-week="13" cx="912.0" cy="141.0" r="4.5"/>
-<path class="rc-hit" data-team-key="sun-god-s-chosen-people" d="M0.0,111.0 L76.0,141.0 L152.0,201.0 L228.0,231.0 L304.0,171.0 L380.0,201.0 L456.0,111.0 L532.0,81.0 L608.0,141.0 L684.0,111.0 L760.0,111.0 L836.0,111.0 L912.0,111.0"/>
-<path class="rc-line" data-team-key="sun-god-s-chosen-people" d="M0.0,111.0 L76.0,141.0 L152.0,201.0 L228.0,231.0 L304.0,171.0 L380.0,201.0 L456.0,111.0 L532.0,81.0 L608.0,141.0 L684.0,111.0 L760.0,111.0 L836.0,111.0 L912.0,111.0"/>
+<circle class="rc-dot" data-team-key="tucking-dick" data-team="Tucking DicK" data-rank="6" data-week="14" cx="988.0" cy="171.0" r="4.5"/>
+<path class="rc-hit" data-team-key="sun-god-s-chosen-people" d="M0.0,111.0 L76.0,141.0 L152.0,201.0 L228.0,231.0 L304.0,171.0 L380.0,201.0 L456.0,111.0 L532.0,81.0 L608.0,141.0 L684.0,111.0 L760.0,111.0 L836.0,111.0 L912.0,111.0 L988.0,111.0"/>
+<path class="rc-line" data-team-key="sun-god-s-chosen-people" d="M0.0,111.0 L76.0,141.0 L152.0,201.0 L228.0,231.0 L304.0,171.0 L380.0,201.0 L456.0,111.0 L532.0,81.0 L608.0,141.0 L684.0,111.0 L760.0,111.0 L836.0,111.0 L912.0,111.0 L988.0,111.0"/>
 <circle class="rc-dot" data-team-key="sun-god-s-chosen-people" data-team="Sun God&#x27;s Chosen People" data-rank="4" data-week="1" cx="0.0" cy="111.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="sun-god-s-chosen-people" data-team="Sun God&#x27;s Chosen People" data-rank="5" data-week="2" cx="76.0" cy="141.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="sun-god-s-chosen-people" data-team="Sun God&#x27;s Chosen People" data-rank="7" data-week="3" cx="152.0" cy="201.0" r="4.5"/>
@@ -496,8 +501,9 @@
 <circle class="rc-dot" data-team-key="sun-god-s-chosen-people" data-team="Sun God&#x27;s Chosen People" data-rank="4" data-week="11" cx="760.0" cy="111.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="sun-god-s-chosen-people" data-team="Sun God&#x27;s Chosen People" data-rank="4" data-week="12" cx="836.0" cy="111.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="sun-god-s-chosen-people" data-team="Sun God&#x27;s Chosen People" data-rank="4" data-week="13" cx="912.0" cy="111.0" r="4.5"/>
-<path class="rc-hit" data-team-key="cuckybucky-kinggordonii" d="M0.0,141.0 L76.0,201.0 L152.0,261.0 L228.0,291.0 L304.0,231.0 L380.0,111.0 L456.0,201.0 L532.0,141.0 L608.0,111.0 L684.0,201.0 L760.0,171.0 L836.0,201.0 L912.0,231.0"/>
-<path class="rc-line" data-team-key="cuckybucky-kinggordonii" d="M0.0,141.0 L76.0,201.0 L152.0,261.0 L228.0,291.0 L304.0,231.0 L380.0,111.0 L456.0,201.0 L532.0,141.0 L608.0,111.0 L684.0,201.0 L760.0,171.0 L836.0,201.0 L912.0,231.0"/>
+<circle class="rc-dot" data-team-key="sun-god-s-chosen-people" data-team="Sun God&#x27;s Chosen People" data-rank="4" data-week="14" cx="988.0" cy="111.0" r="4.5"/>
+<path class="rc-hit" data-team-key="cuckybucky-kinggordonii" d="M0.0,141.0 L76.0,201.0 L152.0,261.0 L228.0,291.0 L304.0,231.0 L380.0,111.0 L456.0,201.0 L532.0,141.0 L608.0,111.0 L684.0,201.0 L760.0,171.0 L836.0,201.0 L912.0,231.0 L988.0,141.0"/>
+<path class="rc-line" data-team-key="cuckybucky-kinggordonii" d="M0.0,141.0 L76.0,201.0 L152.0,261.0 L228.0,291.0 L304.0,231.0 L380.0,111.0 L456.0,201.0 L532.0,141.0 L608.0,111.0 L684.0,201.0 L760.0,171.0 L836.0,201.0 L912.0,231.0 L988.0,141.0"/>
 <circle class="rc-dot" data-team-key="cuckybucky-kinggordonii" data-team="CuckyBucky&amp;KingGordonII" data-rank="5" data-week="1" cx="0.0" cy="141.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="cuckybucky-kinggordonii" data-team="CuckyBucky&amp;KingGordonII" data-rank="7" data-week="2" cx="76.0" cy="201.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="cuckybucky-kinggordonii" data-team="CuckyBucky&amp;KingGordonII" data-rank="9" data-week="3" cx="152.0" cy="261.0" r="4.5"/>
@@ -511,8 +517,9 @@
 <circle class="rc-dot" data-team-key="cuckybucky-kinggordonii" data-team="CuckyBucky&amp;KingGordonII" data-rank="6" data-week="11" cx="760.0" cy="171.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="cuckybucky-kinggordonii" data-team="CuckyBucky&amp;KingGordonII" data-rank="7" data-week="12" cx="836.0" cy="201.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="cuckybucky-kinggordonii" data-team="CuckyBucky&amp;KingGordonII" data-rank="8" data-week="13" cx="912.0" cy="231.0" r="4.5"/>
-<path class="rc-hit" data-team-key="bill-cosby-merritt" d="M0.0,171.0 L76.0,111.0 L152.0,171.0 L228.0,111.0 L304.0,81.0 L380.0,231.0 L456.0,141.0 L532.0,231.0 L608.0,201.0 L684.0,141.0 L760.0,141.0 L836.0,141.0 L912.0,171.0"/>
-<path class="rc-line" data-team-key="bill-cosby-merritt" d="M0.0,171.0 L76.0,111.0 L152.0,171.0 L228.0,111.0 L304.0,81.0 L380.0,231.0 L456.0,141.0 L532.0,231.0 L608.0,201.0 L684.0,141.0 L760.0,141.0 L836.0,141.0 L912.0,171.0"/>
+<circle class="rc-dot" data-team-key="cuckybucky-kinggordonii" data-team="CuckyBucky&amp;KingGordonII" data-rank="5" data-week="14" cx="988.0" cy="141.0" r="4.5"/>
+<path class="rc-hit" data-team-key="bill-cosby-merritt" d="M0.0,171.0 L76.0,111.0 L152.0,171.0 L228.0,111.0 L304.0,81.0 L380.0,231.0 L456.0,141.0 L532.0,231.0 L608.0,201.0 L684.0,141.0 L760.0,141.0 L836.0,141.0 L912.0,171.0 L988.0,201.0"/>
+<path class="rc-line" data-team-key="bill-cosby-merritt" d="M0.0,171.0 L76.0,111.0 L152.0,171.0 L228.0,111.0 L304.0,81.0 L380.0,231.0 L456.0,141.0 L532.0,231.0 L608.0,201.0 L684.0,141.0 L760.0,141.0 L836.0,141.0 L912.0,171.0 L988.0,201.0"/>
 <circle class="rc-dot" data-team-key="bill-cosby-merritt" data-team="Bill Cosby-Merritt" data-rank="6" data-week="1" cx="0.0" cy="171.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="bill-cosby-merritt" data-team="Bill Cosby-Merritt" data-rank="4" data-week="2" cx="76.0" cy="111.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="bill-cosby-merritt" data-team="Bill Cosby-Merritt" data-rank="6" data-week="3" cx="152.0" cy="171.0" r="4.5"/>
@@ -526,8 +533,9 @@
 <circle class="rc-dot" data-team-key="bill-cosby-merritt" data-team="Bill Cosby-Merritt" data-rank="5" data-week="11" cx="760.0" cy="141.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="bill-cosby-merritt" data-team="Bill Cosby-Merritt" data-rank="5" data-week="12" cx="836.0" cy="141.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="bill-cosby-merritt" data-team="Bill Cosby-Merritt" data-rank="6" data-week="13" cx="912.0" cy="171.0" r="4.5"/>
-<path class="rc-hit" data-team-key="fuck-them-picks" d="M0.0,201.0 L76.0,171.0 L152.0,111.0 L228.0,81.0 L304.0,111.0 L380.0,81.0 L456.0,81.0 L532.0,111.0 L608.0,81.0 L684.0,81.0 L760.0,81.0 L836.0,51.0 L912.0,51.0"/>
-<path class="rc-line" data-team-key="fuck-them-picks" d="M0.0,201.0 L76.0,171.0 L152.0,111.0 L228.0,81.0 L304.0,111.0 L380.0,81.0 L456.0,81.0 L532.0,111.0 L608.0,81.0 L684.0,81.0 L760.0,81.0 L836.0,51.0 L912.0,51.0"/>
+<circle class="rc-dot" data-team-key="bill-cosby-merritt" data-team="Bill Cosby-Merritt" data-rank="7" data-week="14" cx="988.0" cy="201.0" r="4.5"/>
+<path class="rc-hit" data-team-key="fuck-them-picks" d="M0.0,201.0 L76.0,171.0 L152.0,111.0 L228.0,81.0 L304.0,111.0 L380.0,81.0 L456.0,81.0 L532.0,111.0 L608.0,81.0 L684.0,81.0 L760.0,81.0 L836.0,51.0 L912.0,51.0 L988.0,51.0"/>
+<path class="rc-line" data-team-key="fuck-them-picks" d="M0.0,201.0 L76.0,171.0 L152.0,111.0 L228.0,81.0 L304.0,111.0 L380.0,81.0 L456.0,81.0 L532.0,111.0 L608.0,81.0 L684.0,81.0 L760.0,81.0 L836.0,51.0 L912.0,51.0 L988.0,51.0"/>
 <circle class="rc-dot" data-team-key="fuck-them-picks" data-team="Fuck them picks" data-rank="7" data-week="1" cx="0.0" cy="201.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="fuck-them-picks" data-team="Fuck them picks" data-rank="6" data-week="2" cx="76.0" cy="171.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="fuck-them-picks" data-team="Fuck them picks" data-rank="4" data-week="3" cx="152.0" cy="111.0" r="4.5"/>
@@ -541,8 +549,9 @@
 <circle class="rc-dot" data-team-key="fuck-them-picks" data-team="Fuck them picks" data-rank="3" data-week="11" cx="760.0" cy="81.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="fuck-them-picks" data-team="Fuck them picks" data-rank="2" data-week="12" cx="836.0" cy="51.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="fuck-them-picks" data-team="Fuck them picks" data-rank="2" data-week="13" cx="912.0" cy="51.0" r="4.5"/>
-<path class="rc-hit" data-team-key="123-packers" d="M0.0,231.0 L76.0,231.0 L152.0,141.0 L228.0,201.0 L304.0,261.0 L380.0,291.0 L456.0,291.0 L532.0,261.0 L608.0,261.0 L684.0,291.0 L760.0,291.0 L836.0,261.0 L912.0,261.0"/>
-<path class="rc-line" data-team-key="123-packers" d="M0.0,231.0 L76.0,231.0 L152.0,141.0 L228.0,201.0 L304.0,261.0 L380.0,291.0 L456.0,291.0 L532.0,261.0 L608.0,261.0 L684.0,291.0 L760.0,291.0 L836.0,261.0 L912.0,261.0"/>
+<circle class="rc-dot" data-team-key="fuck-them-picks" data-team="Fuck them picks" data-rank="2" data-week="14" cx="988.0" cy="51.0" r="4.5"/>
+<path class="rc-hit" data-team-key="123-packers" d="M0.0,231.0 L76.0,231.0 L152.0,141.0 L228.0,201.0 L304.0,261.0 L380.0,291.0 L456.0,291.0 L532.0,261.0 L608.0,261.0 L684.0,291.0 L760.0,291.0 L836.0,261.0 L912.0,261.0 L988.0,291.0"/>
+<path class="rc-line" data-team-key="123-packers" d="M0.0,231.0 L76.0,231.0 L152.0,141.0 L228.0,201.0 L304.0,261.0 L380.0,291.0 L456.0,291.0 L532.0,261.0 L608.0,261.0 L684.0,291.0 L760.0,291.0 L836.0,261.0 L912.0,261.0 L988.0,291.0"/>
 <circle class="rc-dot" data-team-key="123-packers" data-team="123 Packers" data-rank="8" data-week="1" cx="0.0" cy="231.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="123-packers" data-team="123 Packers" data-rank="8" data-week="2" cx="76.0" cy="231.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="123-packers" data-team="123 Packers" data-rank="5" data-week="3" cx="152.0" cy="141.0" r="4.5"/>
@@ -556,8 +565,9 @@
 <circle class="rc-dot" data-team-key="123-packers" data-team="123 Packers" data-rank="10" data-week="11" cx="760.0" cy="291.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="123-packers" data-team="123 Packers" data-rank="9" data-week="12" cx="836.0" cy="261.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="123-packers" data-team="123 Packers" data-rank="9" data-week="13" cx="912.0" cy="261.0" r="4.5"/>
-<path class="rc-hit" data-team-key="dianna-s-doubledeez" d="M0.0,261.0 L76.0,261.0 L152.0,231.0 L228.0,171.0 L304.0,201.0 L380.0,141.0 L456.0,171.0 L532.0,201.0 L608.0,171.0 L684.0,171.0 L760.0,201.0 L836.0,171.0 L912.0,201.0"/>
-<path class="rc-line" data-team-key="dianna-s-doubledeez" d="M0.0,261.0 L76.0,261.0 L152.0,231.0 L228.0,171.0 L304.0,201.0 L380.0,141.0 L456.0,171.0 L532.0,201.0 L608.0,171.0 L684.0,171.0 L760.0,201.0 L836.0,171.0 L912.0,201.0"/>
+<circle class="rc-dot" data-team-key="123-packers" data-team="123 Packers" data-rank="10" data-week="14" cx="988.0" cy="291.0" r="4.5"/>
+<path class="rc-hit" data-team-key="dianna-s-doubledeez" d="M0.0,261.0 L76.0,261.0 L152.0,231.0 L228.0,171.0 L304.0,201.0 L380.0,141.0 L456.0,171.0 L532.0,201.0 L608.0,171.0 L684.0,171.0 L760.0,201.0 L836.0,171.0 L912.0,201.0 L988.0,231.0"/>
+<path class="rc-line" data-team-key="dianna-s-doubledeez" d="M0.0,261.0 L76.0,261.0 L152.0,231.0 L228.0,171.0 L304.0,201.0 L380.0,141.0 L456.0,171.0 L532.0,201.0 L608.0,171.0 L684.0,171.0 L760.0,201.0 L836.0,171.0 L912.0,201.0 L988.0,231.0"/>
 <circle class="rc-dot" data-team-key="dianna-s-doubledeez" data-team="Dianna&#x27;s DoubleDeez" data-rank="9" data-week="1" cx="0.0" cy="261.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="dianna-s-doubledeez" data-team="Dianna&#x27;s DoubleDeez" data-rank="9" data-week="2" cx="76.0" cy="261.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="dianna-s-doubledeez" data-team="Dianna&#x27;s DoubleDeez" data-rank="8" data-week="3" cx="152.0" cy="231.0" r="4.5"/>
@@ -571,8 +581,9 @@
 <circle class="rc-dot" data-team-key="dianna-s-doubledeez" data-team="Dianna&#x27;s DoubleDeez" data-rank="7" data-week="11" cx="760.0" cy="201.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="dianna-s-doubledeez" data-team="Dianna&#x27;s DoubleDeez" data-rank="6" data-week="12" cx="836.0" cy="171.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="dianna-s-doubledeez" data-team="Dianna&#x27;s DoubleDeez" data-rank="7" data-week="13" cx="912.0" cy="201.0" r="4.5"/>
-<path class="rc-hit" data-team-key="jaxson-eat-my-dartbox" d="M0.0,291.0 L76.0,291.0 L152.0,291.0 L228.0,261.0 L304.0,291.0 L380.0,261.0 L456.0,261.0 L532.0,291.0 L608.0,291.0 L684.0,261.0 L760.0,261.0 L836.0,291.0 L912.0,291.0"/>
-<path class="rc-line" data-team-key="jaxson-eat-my-dartbox" d="M0.0,291.0 L76.0,291.0 L152.0,291.0 L228.0,261.0 L304.0,291.0 L380.0,261.0 L456.0,261.0 L532.0,291.0 L608.0,291.0 L684.0,261.0 L760.0,261.0 L836.0,291.0 L912.0,291.0"/>
+<circle class="rc-dot" data-team-key="dianna-s-doubledeez" data-team="Dianna&#x27;s DoubleDeez" data-rank="8" data-week="14" cx="988.0" cy="231.0" r="4.5"/>
+<path class="rc-hit" data-team-key="jaxson-eat-my-dartbox" d="M0.0,291.0 L76.0,291.0 L152.0,291.0 L228.0,261.0 L304.0,291.0 L380.0,261.0 L456.0,261.0 L532.0,291.0 L608.0,291.0 L684.0,261.0 L760.0,261.0 L836.0,291.0 L912.0,291.0 L988.0,261.0"/>
+<path class="rc-line" data-team-key="jaxson-eat-my-dartbox" d="M0.0,291.0 L76.0,291.0 L152.0,291.0 L228.0,261.0 L304.0,291.0 L380.0,261.0 L456.0,261.0 L532.0,291.0 L608.0,291.0 L684.0,261.0 L760.0,261.0 L836.0,291.0 L912.0,291.0 L988.0,261.0"/>
 <circle class="rc-dot" data-team-key="jaxson-eat-my-dartbox" data-team="Jaxson Eat My Dartbox" data-rank="10" data-week="1" cx="0.0" cy="291.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="jaxson-eat-my-dartbox" data-team="Jaxson Eat My Dartbox" data-rank="10" data-week="2" cx="76.0" cy="291.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="jaxson-eat-my-dartbox" data-team="Jaxson Eat My Dartbox" data-rank="10" data-week="3" cx="152.0" cy="291.0" r="4.5"/>
@@ -586,19 +597,20 @@
 <circle class="rc-dot" data-team-key="jaxson-eat-my-dartbox" data-team="Jaxson Eat My Dartbox" data-rank="9" data-week="11" cx="760.0" cy="261.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="jaxson-eat-my-dartbox" data-team="Jaxson Eat My Dartbox" data-rank="10" data-week="12" cx="836.0" cy="291.0" r="4.5"/>
 <circle class="rc-dot" data-team-key="jaxson-eat-my-dartbox" data-team="Jaxson Eat My Dartbox" data-rank="10" data-week="13" cx="912.0" cy="291.0" r="4.5"/>
+<circle class="rc-dot" data-team-key="jaxson-eat-my-dartbox" data-team="Jaxson Eat My Dartbox" data-rank="9" data-week="14" cx="988.0" cy="261.0" r="4.5"/>
       </svg>
     </div>
     <div class="rc-labels rc-right" style="height:312px;">
       <div class="rc-label" data-team-key="the-dynasteve" tabindex="0" style="top:6px;height:30px;line-height:30px;" title="The DynaSteve">The DynaSteve</div>
 <div class="rc-label" data-team-key="ashton-bottom-jeantys" tabindex="0" style="top:66px;height:30px;line-height:30px;" title="Ashton Bottom Jeantys">Ashton Bottom Jeantys</div>
-<div class="rc-label" data-team-key="tucking-dick" tabindex="0" style="top:126px;height:30px;line-height:30px;" title="Tucking DicK">Tucking DicK</div>
+<div class="rc-label" data-team-key="tucking-dick" tabindex="0" style="top:156px;height:30px;line-height:30px;" title="Tucking DicK">Tucking DicK</div>
 <div class="rc-label" data-team-key="sun-god-s-chosen-people" tabindex="0" style="top:96px;height:30px;line-height:30px;" title="Sun God&#x27;s Chosen People">Sun God&#x27;s Chosen People</div>
-<div class="rc-label" data-team-key="cuckybucky-kinggordonii" tabindex="0" style="top:216px;height:30px;line-height:30px;" title="CuckyBucky&amp;KingGordonII">CuckyBucky&amp;KingGordonII</div>
-<div class="rc-label" data-team-key="bill-cosby-merritt" tabindex="0" style="top:156px;height:30px;line-height:30px;" title="Bill Cosby-Merritt">Bill Cosby-Merritt</div>
+<div class="rc-label" data-team-key="cuckybucky-kinggordonii" tabindex="0" style="top:126px;height:30px;line-height:30px;" title="CuckyBucky&amp;KingGordonII">CuckyBucky&amp;KingGordonII</div>
+<div class="rc-label" data-team-key="bill-cosby-merritt" tabindex="0" style="top:186px;height:30px;line-height:30px;" title="Bill Cosby-Merritt">Bill Cosby-Merritt</div>
 <div class="rc-label" data-team-key="fuck-them-picks" tabindex="0" style="top:36px;height:30px;line-height:30px;" title="Fuck them picks">Fuck them picks</div>
-<div class="rc-label" data-team-key="123-packers" tabindex="0" style="top:246px;height:30px;line-height:30px;" title="123 Packers">123 Packers</div>
-<div class="rc-label" data-team-key="dianna-s-doubledeez" tabindex="0" style="top:186px;height:30px;line-height:30px;" title="Dianna&#x27;s DoubleDeez">Dianna&#x27;s DoubleDeez</div>
-<div class="rc-label" data-team-key="jaxson-eat-my-dartbox" tabindex="0" style="top:276px;height:30px;line-height:30px;" title="Jaxson Eat My Dartbox">Jaxson Eat My Dartbox</div>
+<div class="rc-label" data-team-key="123-packers" tabindex="0" style="top:276px;height:30px;line-height:30px;" title="123 Packers">123 Packers</div>
+<div class="rc-label" data-team-key="dianna-s-doubledeez" tabindex="0" style="top:216px;height:30px;line-height:30px;" title="Dianna&#x27;s DoubleDeez">Dianna&#x27;s DoubleDeez</div>
+<div class="rc-label" data-team-key="jaxson-eat-my-dartbox" tabindex="0" style="top:246px;height:30px;line-height:30px;" title="Jaxson Eat My Dartbox">Jaxson Eat My Dartbox</div>
     </div>
     <div class="rc-tooltip"></div>
   </div>
@@ -606,46 +618,87 @@
 </div>
   </section>
 
+  <section class="sec-playoffs">
+    <h2>🏆 The Bracket</h2>
+    <p class="subtitle" style="margin:0 0 10px;">Round one is Week 15, the semifinals are Week 16 and the championship is Week 17. Projections are Sleeper's, for each team's best healthy lineup this week.</p>
+    <p class="nm-label">Round one</p>
+    <div class="vs-card">
+      <div class="vs-team"><strong>#3 Ashton Bottom Jeantys</strong><span>18-10 · projected 177.1</span></div>
+      <div class="vs-mid">vs</div>
+      <div class="vs-team"><strong>#6 Dianna's DoubleDeez</strong><span>14-14 · projected 163.5</span></div>
+    </div>
+    <div class="recap" style="margin:10px 0 16px;">
+      <p>The commissioner against Brandon. Brandon's lineup projects about 13 points better, but that projection still has Trevor Lawrence in it, and Lawrence is in the concussion protocol. If he can't play, the spot next to Baker Mayfield goes to Mason Rudolph, Tommy DeVito or Kedon Slovis. Rudolph is the best bet (15.1 projected against Baltimore), and that version of Brandon's lineup projects 173.2. The commissioner's path is the receivers: Drake London, Carnell Tate and Zay Flowers scored 68.6 together this week.</p>
+    </div>
+    <div class="vs-card">
+      <div class="vs-team"><strong>#4 Sun God's Chosen People</strong><span>17-11 · projected 181.4</span></div>
+      <div class="vs-mid">vs</div>
+      <div class="vs-team"><strong>#5 Tucking DicK</strong><span>14-14 · projected 165.8</span></div>
+    </div>
+    <div class="recap" style="margin:10px 0 16px;">
+      <p>A rematch of this week, when Joe won 187.3 to 152.88. On paper it's Jack's game: a 16-point edge in projections, and 94 more points than Joe over the season. Joe is the hotter team right now, with 176.66 and 187.3 the last two weeks.</p>
+    </div>
+    <p class="nm-take" style="margin:0 0 18px;"><strong>Byes:</strong> Steve gets the Jack and Joe winner in Week 16. Nick gets the winner of the commissioner and Brandon. Steve and Nick are on opposite sides of the bracket, so this week's 228.72 to 146.74 game could come back as the final.</p>
+    <p class="nm-label">Toilet bowl</p>
+    <p class="nm-take" style="margin:0 0 10px;">The bottom four, over two weeks. The two teams that lose this week play each other in Week 16, and whoever loses twice is the king of last place: the punishment, and the 1.01.</p>
+    <div class="vs-card">
+      <div class="vs-team"><strong>#7 CuckyBucky&amp;<wbr>KingGordonII</strong><span>13-15 · projected 172.4</span></div>
+      <div class="vs-mid">vs</div>
+      <div class="vs-team"><strong>#10 123 Packers</strong><span>3-25 · projected 112.1</span></div>
+    </div>
+    <div class="recap" style="margin:10px 0 16px;">
+      <p>Nic and Ryan, a day after their trade. Nic owns Nic's own 1st again, which makes this a strange week. A win takes the 1.01 off the table. Two losses mean the punishment and the 1.01, both Nic's. Ryan's projection assumes a full lineup, something Ryan hasn't set since Week 5. This week Ryan started one player.</p>
+    </div>
+    <div class="vs-card">
+      <div class="vs-team"><strong>#8 Bill Cosby-Merritt</strong><span>11-17 · projected 145.4</span></div>
+      <div class="vs-mid">vs</div>
+      <div class="vs-team"><strong>#9 Jaxson Eat My Dartbox</strong><span>3-25 · projected 144.2</span></div>
+    </div>
+    <div class="recap" style="margin:10px 0 16px;">
+      <p>The closest projection on the board, if Wimmer fills out a lineup. Joe Burrow, Tee Higgins and Tyler Warren are all on the roster, and Wimmer started seven players this week. Will pulled the lineup in Week 13 and put up 143.16 in Week 14, so there's no telling which Will shows up. Nic has a stake here too, since Wimmer's 2027 2nd is Nic's now.</p>
+    </div>
+  </section>
+
   <section class="sec-blue">
     <h2>⚔️ This Week — Matchups</h2>
     <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9221.jpg" alt="Jahmyr Gibbs" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9488.jpg" alt="Jaxon Smith-Njigba" onerror="this.style.visibility='hidden'">
       <div class="matchup-body">
-        <div><strong>Fuck them picks</strong> def. Jaxson Eat My Dartbox <span class="score">154.52 – 0</span></div>
-        <div class="matchup-topscorer">Jahmyr Gibbs · 23.5 pts (Fuck them picks)</div>
-        <div class="note">Nick clinched a while ago and played like it: 154.52, led by Jahmyr Gibbs (23.5), CeeDee Lamb (20.9) and Christian Watson (20.3). Wimmer went back to a fully empty lineup after two weeks of starting the Commanders defense, and cut Jauan Jennings. Nick is 21-5.</div>
+        <div><strong>The DynaSteve</strong> def. Fuck them picks <span class="score">228.72 – 146.74</span></div>
+        <div class="matchup-topscorer">Jaxon Smith-Njigba · 42.1 pts (The DynaSteve)</div>
+        <div class="note">The 1 and 2 seeds, playing for nothing but pride, and Steve took it 228.72 to 146.74, the highest score of the week. Jaxon Smith-Njigba had 42.1, Matthew Golden 25.4 and Travis Kelce 23.0. Nick started DeVonta Smith in a 27-0 Eagles loss (0.0) and Emmett Johnson (0.4). Steve finishes 26-2 and Nick 21-7, and both sit out round one.</div>
       </div>
     </div>
     <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/13279.jpg" alt="Carnell Tate" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/8112.jpg" alt="Drake London" onerror="this.style.visibility='hidden'">
       <div class="matchup-body">
-        <div><strong>The DynaSteve</strong> def. Dianna's DoubleDeez <span class="score">146.76 – 136.02</span></div>
-        <div class="matchup-topscorer">Carnell Tate · 30.7 pts (Dianna's DoubleDeez)</div>
-        <div class="note">Steve won again behind Brock Purdy (29.32), Matthew Golden (25.6) and Christian McCaffrey (24.8), and is 24-2. The commissioner had the best player on the field, rookie Carnell Tate, the 4th pick in this year's draft, with 30.7. Keenan Allen added 22.9 and Jayden Daniels scored 0.4. The head-to-head loss mattered less than the median. The commissioner finished at 136.02 with nobody left for Monday. Jack went into Monday night at 111.86 with Dak Prescott, George Pickens and Brandon Aubrey still to play, and needed about 24 points from them to pass the commissioner. They scored 17.12 in a 36-10 loss in Seattle. That's the commissioner's 12th win, and it might be the one that decides the playoff race.</div>
+        <div><strong>Dianna's DoubleDeez</strong> def. Jaxson Eat My Dartbox <span class="score">185.82 – 53.68</span></div>
+        <div class="matchup-topscorer">Drake London · 26.6 pts (Dianna's DoubleDeez)</div>
+        <div class="note">The commissioner needed the median to be safe and cleared it easily: 185.82, the fourth-best score of the week. Drake London scored 26.6, Carnell Tate 23.2 and Chase Brown 21.0. Wimmer set a partial lineup this time, seven players including Joe Burrow and Saquon Barkley, and scored 53.68. The commissioner finishes 14-14, in the playoffs as the 6 seed.</div>
       </div>
     </div>
     <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/8132.jpg" alt="Tyler Allgeier" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4984.jpg" alt="Josh Allen" onerror="this.style.visibility='hidden'">
       <div class="matchup-body">
-        <div><strong>CuckyBucky&KingGordonII</strong> def. 123 Packers <span class="score">120.88 – 0</span></div>
-        <div class="matchup-topscorer">Tyler Allgeier · 21.8 pts (CuckyBucky&KingGordonII)</div>
-        <div class="note">Nic beat Ryan, whose team is now called 123 Packers, but scored 120.88 and missed the median, so the week went 1-1. Josh Allen scored 21.68 and Tyler Allgeier 21.8. Nic also cut Deshaun Watson on Saturday, the best waiver pickup in the league this season, 156.72 points for this team. Nic is 11-15 and still alive, but the path is narrow now.</div>
+        <div><strong>CuckyBucky&KingGordonII</strong> def. Ashton Bottom Jeantys <span class="score">186.22 – 157.34</span></div>
+        <div class="matchup-topscorer">Josh Allen · 35.14 pts (CuckyBucky&KingGordonII)</div>
+        <div class="note">Nic did everything Nic could: 186.22, a win over Brandon and a median win. Josh Allen scored 35.14, Bryce Young 28.18 in a 52-point Panthers game, Chris Olave 27.6, and Raheim Sanders 22.7 after being picked up Sunday morning. Joe and the commissioner both won twice too, so Nic finishes 13-15, a game out. Brandon lost and still moved up to the 3 seed, and that was settled on Monday night. Jack was at 152.88 and holding the last median spot with Brenton Strange left to play. Brandon was at 150.14 with Trevor Lawrence. Lawrence scored 7.2, Strange scored 0.0, and Brandon passed Jack for the median win. Lawrence reported concussion symptoms after the game.</div>
       </div>
     </div>
     <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/6794.jpg" alt="Justin Jefferson" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7594.jpg" alt="Chuba Hubbard" onerror="this.style.visibility='hidden'">
       <div class="matchup-body">
-        <div><strong>Tucking DicK</strong> def. Bill Cosby-Merritt <span class="score">176.66 – 103.8</span></div>
-        <div class="matchup-topscorer">Justin Jefferson · 40.9 pts (Tucking DicK)</div>
-        <div class="note">Will pulled the lineup mid-week. Two slots sat empty, including the kicker, and both quarterback spots went to players who scored zero, Jacoby Brissett and Anthony Richardson. That handed Joe two free wins, the head-to-head and the median. Justin Jefferson (40.9) and Pat Bryant (31.5) made it look easy anyway. Joe jumps to 12-14 and into a playoff spot, which boxes Nic out unless Nic gets help. Will is 10-16 and effectively done. Next week Will plays Ryan. If Will goes negative and Ryan starts nobody again, Ryan gets a win, and Wimmer is left alone in last place with the 1.01 in the background.</div>
+        <div><strong>Tucking DicK</strong> def. Sun God's Chosen People <span class="score">187.3 – 152.88</span></div>
+        <div class="matchup-topscorer">Chuba Hubbard · 39.5 pts (Tucking DicK)</div>
+        <div class="note">Joe needed one win and got two. Chuba Hubbard scored 39.5 in the Panthers' 52-35 win, and Jordan Love added 29.28 on Sunday night. Joe finishes 14-14, the 5 seed on points, and gets Jack again in round one. Jack lost twice: once to Joe and once to the median, by 2.23 points, with Brenton Strange's Monday-night zero. That was the difference between the 3 seed and the 4.</div>
       </div>
     </div>
     <div class="matchup">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7564.jpg" alt="Ja'Marr Chase" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/6797.jpg" alt="Justin Herbert" onerror="this.style.visibility='hidden'">
       <div class="matchup-body">
-        <div><strong>Ashton Bottom Jeantys</strong> def. Sun God's Chosen People <span class="score">174.02 – 128.98</span></div>
-        <div class="matchup-topscorer">Ja'Marr Chase · 29.2 pts (Ashton Bottom Jeantys)</div>
-        <div class="note">Both teams were already in, and Brandon won the seeding battle: Ja'Marr Chase scored 29.2, Tetairoa McMillan 22.4, and Kenneth Walker was back from his groin injury with 19.0 on Thursday. Both teams are 17-9. Jack's Monday night was the story. Dak, Pickens and Aubrey combined for 17.12, Jack finished at 128.98, 3.52 under the median line, and the commissioner got the last median win instead.</div>
+        <div><strong>Bill Cosby-Merritt</strong> def. 123 Packers <span class="score">143.16 – 32.58</span></div>
+        <div class="matchup-topscorer">Justin Herbert · 32.58 pts (123 Packers)</div>
+        <div class="note">Ryan started one player. It was Justin Herbert, who scored 32.58 in a 41-18 Chargers win, the most Ryan's team has scored since Week 5. Will won anyway, 143.16 to 32.58, with Jameson Williams at 31.5 and Anthony Richardson at 26.5. Richardson's points came in the Colts' 27-0 win in Philadelphia, against Will's own Eagles. Will finishes 11-17. Ryan finishes 3-25, last on points by 81, and is the 10 seed in the toilet bowl.</div>
       </div>
     </div>
   </section>
@@ -653,45 +706,45 @@
   <section class="sec-green">
     <h2>🔥 Top Performances</h2>
     <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/6794.jpg" alt="Justin Jefferson" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9488.jpg" alt="Jaxon Smith-Njigba" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Justin Jefferson</strong><span>40.9</span></div>
-        <div class="player-meta">Tucking DicK · in a free win</div>
+        <div class="player-name-line"><strong>Jaxon Smith-Njigba</strong><span>42.1</span></div>
+        <div class="player-meta">The DynaSteve · in the 1 vs. 2 seed game</div>
       </div>
     </div>
     <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/12492.jpg" alt="Pat Bryant" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7594.jpg" alt="Chuba Hubbard" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Pat Bryant</strong><span>31.5</span></div>
-        <div class="player-meta">Tucking DicK</div>
+        <div class="player-name-line"><strong>Chuba Hubbard</strong><span>39.5</span></div>
+        <div class="player-meta">Tucking DicK · Panthers 52, Saints 35</div>
       </div>
     </div>
     <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/13279.jpg" alt="Carnell Tate" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4984.jpg" alt="Josh Allen" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Carnell Tate</strong><span>30.7</span></div>
-        <div class="player-meta">Dianna's DoubleDeez · rookie, 4th pick in this year's draft</div>
+        <div class="player-name-line"><strong>Josh Allen</strong><span>35.14</span></div>
+        <div class="player-meta">CuckyBucky&KingGordonII · 40-37 win in Green Bay</div>
       </div>
     </div>
     <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/11620.jpg" alt="Rome Odunze" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/6797.jpg" alt="Justin Herbert" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Rome Odunze</strong><span>29.9</span></div>
+        <div class="player-name-line"><strong>Justin Herbert</strong><span>32.58</span></div>
+        <div class="player-meta">123 Packers · the only player Ryan started</div>
+      </div>
+    </div>
+    <div class="player-card">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/8148.jpg" alt="Jameson Williams" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>Jameson Williams</strong><span>31.5</span></div>
         <div class="player-meta">Bill Cosby-Merritt</div>
       </div>
     </div>
-    <div class="player-card">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/8183.jpg" alt="Brock Purdy" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>Brock Purdy</strong><span>29.32</span></div>
-        <div class="player-meta">The DynaSteve</div>
-      </div>
-    </div>
     <div class="player-card" style="margin-top:4px; padding-top:12px; border-top:1px dashed var(--border);">
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/11566.jpg" alt="Jayden Daniels" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7525.jpg" alt="DeVonta Smith" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Jayden Daniels</strong> <span class="move-down">0.4</span></div>
-        <div class="player-meta">Dianna's DoubleDeez · dud of the week, from the commissioner's starting quarterback</div>
+        <div class="player-name-line"><strong>DeVonta Smith</strong> <span class="move-down">0</span></div>
+        <div class="player-meta">Fuck them picks · dud of the week, the Eagles were shut out 27-0 at home</div>
       </div>
     </div>
   </section>
@@ -699,26 +752,40 @@
   <section class="sec-purple">
     <h2>🔄 Notable Moves</h2>
     <div class="nm-group">
-      <p class="nm-label">Renames</p>
+      <p class="nm-label">Trades</p>
       <div class="player-card nm-card">
-        <img class="player-photo" src="https://a.espncdn.com/i/teamlogos/leagues/500/nfl.png" alt="NFL" onerror="this.style.visibility='hidden'">
+        <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/13287.jpg" alt="Jeremiyah Love" onerror="this.style.visibility='hidden'">
         <div class="player-info">
-          <div class="player-name-line"><strong>Two more new names</strong><span class="nm-tag trade">Renames</span></div>
-          <div class="player-meta">Team names</div>
-          <div class="nm-take">Ryan's team is now 123 Packers, his fourth name of the season. Nic's team is now CuckyBucky&KingGordonII, its fifth.</div>
+          <div class="player-name-line"><strong>Nic buys back the 1st</strong><span class="nm-tag trade">Trade</span></div>
+          <div class="player-meta">CuckyBucky&amp;KingGordonII and 123 Packers · Monday, 8:05 PM ET</div>
+          <div class="nm-swap">
+            <div><span class="nm-side">Nic gets</span>Bhayshul Tuten (RB)<br>2027 1st (Nic's own)<br>2027 2nd (Wimmer's)</div>
+            <div><span class="nm-side">Ryan gets</span>Jeremiyah Love (RB)<br>2027 3rd (Jack's)<br>2028 3rd (Ryan's own)</div>
+          </div>
+          <div class="nm-take">Nic got Love with the pick that came out of last year's tank. Ten minutes before Monday night kickoff, with the playoffs already out of reach, Nic sent Love and two 3rds to this year's tanker for Nic's own 2027 1st, Wimmer's 2nd and Tuten, who has outscored Love 169.7 to 53.4 this season. Ryan adds another young running back to the rebuild.</div>
+        </div>
+      </div>
+    </div>
+    <div class="nm-group">
+      <p class="nm-label">Injury report</p>
+      <div class="player-card nm-card">
+        <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7523.jpg" alt="Trevor Lawrence" onerror="this.style.visibility='hidden'">
+        <div class="player-info">
+          <div class="player-name-line"><strong>Trevor Lawrence</strong><span class="nm-tag q">Concussion</span></div>
+          <div class="player-meta">QB · Ashton Bottom Jeantys · JAX</div>
+          <div class="nm-take">Entered the concussion protocol after Monday night's 27-9 win over Pittsburgh. It's his third concussion, and his status for Sunday at Houston is in doubt. Brandon starts two quarterbacks, so the options next to Baker Mayfield are Mason Rudolph, Tommy DeVito and Kedon Slovis.</div>
         </div>
       </div>
     </div>
     <div class="nm-group">
       <p class="nm-label">Waiver wire</p>
       <ul class="nm-list">
-        <li>Nic cut Deshaun Watson, the best waiver pickup in the league this season.</li>
-        <li>Ryan added the Eagles defense, for the collection. It gave up 39 points on Sunday.</li>
-        <li>Joe added kicker Brandon McManus and started him (3.0).</li>
-        <li>Will cut the Browns defense. Brandon added quarterback Kedon Slovis.</li>
+        <li>Nic picked up Raheim Sanders on Sunday morning, cutting Spencer Rattler, and started him: 22.7 points. Nic also added Isiah Pacheco and Xavier Restrepo.</li>
+        <li>Joe changed kickers again, Brandon McManus out and Jason Sanders in, and added Audric Estime.</li>
+        <li>Brandon cut DJ Giddens on Thursday and picked him back up on Sunday.</li>
+        <li>The commissioner swapped Ameer Abdullah for Jaylen Wright. Jack added kicker Spencer Shrader (7.0).</li>
       </ul>
     </div>
-    <p class="nm-footnote">No trades this week.</p>
   </section>
 
   <section class="sec-up">
@@ -734,18 +801,18 @@
     </div>
     <div class="player-card ww-row">
       <span class="ww-rank">2</span>
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/1479.jpg" alt="Keenan Allen" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7600.jpg" alt="Pat Freiermuth" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Keenan Allen</strong><span>114.5</span></div>
-        <div class="player-meta">WR · Dianna's DoubleDeez</div>
+        <div class="player-name-line"><strong>Pat Freiermuth</strong><span>122.6</span></div>
+        <div class="player-meta">TE · 123 Packers</div>
       </div>
     </div>
     <div class="player-card ww-row">
       <span class="ww-rank">3</span>
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/7600.jpg" alt="Pat Freiermuth" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/1479.jpg" alt="Keenan Allen" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Pat Freiermuth</strong><span>113.4</span></div>
-        <div class="player-meta">TE · 123 Packers</div>
+        <div class="player-name-line"><strong>Keenan Allen</strong><span>120.4</span></div>
+        <div class="player-meta">WR · Dianna's DoubleDeez</div>
       </div>
     </div>
     <div class="player-card ww-row">
@@ -768,7 +835,7 @@
       <span class="ww-rank">6</span>
       <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9482.jpg" alt="Michael Mayer" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Michael Mayer</strong><span>105.3</span></div>
+        <div class="player-name-line"><strong>Michael Mayer</strong><span>111</span></div>
         <div class="player-meta">TE · Ashton Bottom Jeantys</div>
       </div>
     </div>
@@ -784,7 +851,7 @@
       <span class="ww-rank">8</span>
       <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/5995.jpg" alt="Justice Hill" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Justice Hill</strong><span>86.6</span></div>
+        <div class="player-name-line"><strong>Justice Hill</strong><span>99.5</span></div>
         <div class="player-meta">RB · Fuck them picks</div>
       </div>
     </div>
@@ -792,7 +859,7 @@
       <span class="ww-rank">9</span>
       <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4993.jpg" alt="Mike Gesicki" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Mike Gesicki</strong><span>67.6</span></div>
+        <div class="player-name-line"><strong>Mike Gesicki</strong><span>73.5</span></div>
         <div class="player-meta">TE · Jaxson Eat My Dartbox</div>
       </div>
     </div>
@@ -829,7 +896,7 @@
       <span class="ww-rank">3</span>
       <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/1479.jpg" alt="Keenan Allen" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Keenan Allen</strong><span>114.5</span></div>
+        <div class="player-name-line"><strong>Keenan Allen</strong><span>120.4</span></div>
         <div class="player-meta">WR · cut by Bill Cosby-Merritt · now on Dianna's DoubleDeez</div>
       </div>
     </div>
@@ -837,12 +904,36 @@
       <span class="ww-rank">4</span>
       <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9501.jpg" alt="DeMario Douglas" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>DeMario Douglas</strong><span>107.4</span></div>
+        <div class="player-name-line"><strong>DeMario Douglas</strong><span>115.5</span></div>
         <div class="player-meta">WR · cut by CuckyBucky&KingGordonII · now on Ashton Bottom Jeantys</div>
       </div>
     </div>
     <div class="player-card ww-row">
       <span class="ww-rank">5</span>
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/5995.jpg" alt="Justice Hill" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>Justice Hill</strong><span>111.1</span></div>
+        <div class="player-meta">RB · cut by Dianna's DoubleDeez · now on Fuck them picks</div>
+      </div>
+    </div>
+    <div class="player-card ww-row">
+      <span class="ww-rank">6</span>
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9501.jpg" alt="DeMario Douglas" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>DeMario Douglas</strong><span>105.3</span></div>
+        <div class="player-meta">WR · cut by 123 Packers · now on Ashton Bottom Jeantys</div>
+      </div>
+    </div>
+    <div class="player-card ww-row">
+      <span class="ww-rank">7</span>
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4993.jpg" alt="Mike Gesicki" onerror="this.style.visibility='hidden'">
+      <div class="player-info">
+        <div class="player-name-line"><strong>Mike Gesicki</strong><span>105</span></div>
+        <div class="player-meta">TE · cut by CuckyBucky&KingGordonII · now on Jaxson Eat My Dartbox</div>
+      </div>
+    </div>
+    <div class="player-card ww-row">
+      <span class="ww-rank">8</span>
       <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/2505.jpg" alt="Darren Waller" onerror="this.style.visibility='hidden'">
       <div class="player-info">
         <div class="player-name-line"><strong>Darren Waller</strong><span>103</span></div>
@@ -850,67 +941,43 @@
       </div>
     </div>
     <div class="player-card ww-row">
-      <span class="ww-rank">6</span>
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/4993.jpg" alt="Mike Gesicki" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>Mike Gesicki</strong><span>99.1</span></div>
-        <div class="player-meta">TE · cut by CuckyBucky&KingGordonII · now on Jaxson Eat My Dartbox</div>
-      </div>
-    </div>
-    <div class="player-card ww-row">
-      <span class="ww-rank">7</span>
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/5995.jpg" alt="Justice Hill" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>Justice Hill</strong><span>98.2</span></div>
-        <div class="player-meta">RB · cut by Dianna's DoubleDeez · now on Fuck them picks</div>
-      </div>
-    </div>
-    <div class="player-card ww-row">
-      <span class="ww-rank">8</span>
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/9501.jpg" alt="DeMario Douglas" onerror="this.style.visibility='hidden'">
-      <div class="player-info">
-        <div class="player-name-line"><strong>DeMario Douglas</strong><span>97.2</span></div>
-        <div class="player-meta">WR · cut by 123 Packers · now on Ashton Bottom Jeantys</div>
-      </div>
-    </div>
-    <div class="player-card ww-row">
       <span class="ww-rank">9</span>
       <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/5001.jpg" alt="Dalton Schultz" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Dalton Schultz</strong><span>94.7</span></div>
+        <div class="player-name-line"><strong>Dalton Schultz</strong><span>100.8</span></div>
         <div class="player-meta">TE · cut by Tucking DicK · now on Dianna's DoubleDeez</div>
       </div>
     </div>
     <div class="player-card ww-row">
       <span class="ww-rank">10</span>
-      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/11435.jpg" alt="Emanuel Wilson" onerror="this.style.visibility='hidden'">
+      <img class="player-photo" src="https://sleepercdn.com/content/nfl/players/10218.jpg" alt="Xavier Hutchinson" onerror="this.style.visibility='hidden'">
       <div class="player-info">
-        <div class="player-name-line"><strong>Emanuel Wilson</strong><span>86</span></div>
-        <div class="player-meta">RB · cut by 123 Packers · still a free agent</div>
+        <div class="player-name-line"><strong>Xavier Hutchinson</strong><span>93.7</span></div>
+        <div class="player-meta">WR · cut by Dianna's DoubleDeez · still a free agent</div>
       </div>
     </div>
   </section>
 
   <section class="sec-whatif">
     <h2>🤔 What If They Tried?</h2>
-    <p class="subtitle" style="margin:0 0 10px;">Ryan (123 Packers) and Wimmer (Jaxson Eat My Dartbox) stopped setting real lineups in Week 6. This is the full league standings as it is, and as it would be if both of them had kept playing from Week 6 through Week 13. Records include the league-median game, ties go to total points, and the top six make the playoffs. "Likely" starts each week's highest-projected players on their roster (Sleeper's own projections) and counts what those players actually scored. "Perfect" is the best possible lineup in hindsight. Taxi-squad and IR players are left out.</p>
+    <p class="subtitle" style="margin:0 0 10px;">Ryan (123 Packers) and Wimmer (Jaxson Eat My Dartbox) stopped setting real lineups in Week 6. This is the full league standings as it is, and as it would be if both of them had kept playing from Week 6 through Week 14. Records include the league-median game, ties go to total points, and the top six make the playoffs. "Likely" starts each week's highest-projected players on their roster (Sleeper's own projections) and counts what those players actually scored. "Perfect" is the best possible lineup in hindsight. Taxi-squad and IR players are left out.</p>
     <div class="table-scroll">
     <table class="wi-table">
       <tr><th>#</th><th>Team</th><th class="num">Actual</th><th class="num">Likely</th><th class="num">Perfect</th></tr>
-      <tr><td class="rank">1</td><td>The DynaSteve</td><td class="num">24-2</td><td class="num"><strong>24-2</strong></td><td class="num">24-2</td></tr>
-      <tr><td class="rank">2</td><td>Fuck them picks</td><td class="num">21-5</td><td class="num"><strong>21-5</strong></td><td class="num">20-6</td></tr>
-      <tr><td class="rank">3</td><td>Sun God's Chosen People</td><td class="num">17-9</td><td class="num"><strong>17-9</strong></td><td class="num">16-10</td></tr>
-      <tr><td class="rank">4</td><td>Ashton Bottom Jeantys</td><td class="num">17-9</td><td class="num"><strong>16-10</strong></td><td class="num">15-11</td></tr>
-      <tr><td class="rank">5</td><td>Dianna's DoubleDeez</td><td class="num">12-14</td><td class="num"><strong>12-14</strong></td><td class="num">11-15</td></tr>
-      <tr class="wi-cut"><td class="rank">6</td><td>Tucking DicK</td><td class="num">12-14</td><td class="num"><strong>11-15</strong></td><td class="num">11-15</td></tr>
-      <tr><td class="rank">7</td><td>CuckyBucky&KingGordonII</td><td class="num">11-15</td><td class="num"><strong>10-16</strong></td><td class="num">10-16</td></tr>
-      <tr><td class="rank">8</td><td>Bill Cosby-Merritt</td><td class="num">10-16</td><td class="num"><strong>8-18</strong></td><td class="num">7-19</td></tr>
-      <tr><td class="rank">9</td><td>Jaxson Eat My Dartbox</td><td class="num">3-23</td><td class="num"><strong>7-19</strong></td><td class="num">11-15</td></tr>
-      <tr><td class="rank">10</td><td>123 Packers</td><td class="num">3-23</td><td class="num"><strong>4-22</strong></td><td class="num">5-21</td></tr>
+      <tr><td class="rank">1</td><td>The DynaSteve</td><td class="num">26-2</td><td class="num"><strong>26-2</strong></td><td class="num">26-2</td></tr>
+      <tr><td class="rank">2</td><td>Fuck them picks</td><td class="num">21-7</td><td class="num"><strong>21-7</strong></td><td class="num">20-8</td></tr>
+      <tr><td class="rank">3</td><td>Sun God's Chosen People</td><td class="num">17-11</td><td class="num"><strong>17-11</strong></td><td class="num">16-12</td></tr>
+      <tr><td class="rank">4</td><td>Ashton Bottom Jeantys</td><td class="num">18-10</td><td class="num"><strong>17-11</strong></td><td class="num">15-13</td></tr>
+      <tr><td class="rank">5</td><td>Dianna's DoubleDeez</td><td class="num">14-14</td><td class="num"><strong>14-14</strong></td><td class="num">13-15</td></tr>
+      <tr class="wi-cut"><td class="rank">6</td><td>Tucking DicK</td><td class="num">14-14</td><td class="num"><strong>13-15</strong></td><td class="num">13-15</td></tr>
+      <tr><td class="rank">7</td><td>CuckyBucky&KingGordonII</td><td class="num">13-15</td><td class="num"><strong>12-16</strong></td><td class="num">12-16</td></tr>
+      <tr><td class="rank">8</td><td>Bill Cosby-Merritt</td><td class="num">11-17</td><td class="num"><strong>9-19</strong></td><td class="num">7-21</td></tr>
+      <tr><td class="rank">9</td><td>Jaxson Eat My Dartbox</td><td class="num">3-25</td><td class="num"><strong>7-21</strong></td><td class="num">12-16</td></tr>
+      <tr><td class="rank">10</td><td>123 Packers</td><td class="num">3-25</td><td class="num"><strong>4-24</strong></td><td class="num">6-22</td></tr>
     </table>
     </div>
     <div class="recap" style="margin-top:12px;">
-      <p>Ryan's roster really is this bad. Over the tank weeks, even a perfect lineup every week only goes 2-14, and the likely version goes 1-15, so the tank cost Ryan about one win. Wimmer is a different story: a normal, projections-based lineup goes 5-11 over those weeks, and a perfect one goes 9-7. With perfect lineups Wimmer would be 11-15 right now, ahead of three teams still fighting for a playoff spot. In Week 8 alone, Joe Burrow (39.5) and Tee Higgins (37.5) sat on Wimmer's bench behind an empty lineup.</p>
+      <p>Ryan's roster really is this bad. Over the tank weeks, even a perfect lineup every week only goes 3-15, and the likely version goes 1-17, so the tank cost Ryan about one win. Wimmer is a different story: a normal, projections-based lineup goes 5-13 over those weeks, and a perfect one goes 10-8. With perfect lineups Wimmer would have finished 12-16, a game better than Will actually did. In Week 8 alone, Joe Burrow (39.5) and Tee Higgins (37.5) sat on Wimmer's bench behind an empty lineup.</p>
     </div>
     <p class="nm-label" style="margin-top:12px;">Who got free wins (most likely lineups)</p>
     <ul class="nm-list">
@@ -920,7 +987,7 @@
       <li><strong>Ashton Bottom Jeantys.</strong> A Week 8 median win.</li>
     </ul>
     <div class="recap" style="margin-top:12px;">
-      <p>That matters going into the last week. In the real standings, the commissioner and Joe are 12-14, Nic is 11-15 and Will is 10-16. With likely lineups, Joe drops to 11-15, Nic to 10-16 and Will to 8-18, and the commissioner, the only one of the four who got nothing from the tank, would be alone in fifth. On top of that, Will's pulled lineup in Week 13 handed Joe two more wins. That one isn't counted here, since only Ryan and Wimmer are tracked.</p>
+      <p>The final word on the tank: it didn't change the playoff field. All three versions of the standings have the same six teams, and the same two first-round games, the commissioner against Brandon and Jack against Joe. What changes is the seeding. With likely lineups, Joe loses the Week 7 free win and Brandon loses the Week 8 median win, so the commissioner would be the 5 seed and Brandon the 4, and that winner would get Steve in the semifinals instead of Nick.</p>
     </div>
   </section>
 
@@ -930,18 +997,54 @@
     <div class="fan-group" style="--fan-color:#00338d">
       <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/buf.png" alt="Buffalo Bills logo" width="28" height="28"></div>
       <div class="fan-body">
-        <div class="team-line"><span>Bills</span><span class="record">10-2</span></div>
+        <div class="team-line"><span>Bills</span><span class="record">11-2</span></div>
         <div class="who">Tucking DicK</div>
-        <div class="note">Lost 26-24 in New England. Joe's other team won and so did Joe's fantasy team, twice, so it was still a good weekend.</div>
+        <div class="note">Won 40-37 in Green Bay on Sunday night, the same weekend Joe went 2-0 and clinched a playoff spot.</div>
       </div>
     </div>
 
     <div class="fan-group" style="--fan-color:#aa0000">
       <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/sf.png" alt="San Francisco 49ers logo" width="28" height="28"></div>
       <div class="fan-body">
-        <div class="team-line"><span>49ers</span><span class="record">11-1</span></div>
+        <div class="team-line"><span>49ers</span><span class="record">12-1</span></div>
         <div class="who">Tucking DicK</div>
-        <div class="note">Won 33-23 against the Giants. Brock Purdy (29.32) and Christian McCaffrey (24.8) were both in Steve's lineup for it.</div>
+        <div class="note">Beat the Rams 27-12. Brock Purdy (19.48) and Christian McCaffrey (13.6) were in Steve's lineup again.</div>
+      </div>
+    </div>
+
+    <div class="fan-group" style="--fan-color:#002a5c">
+      <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/ne.png" alt="New England Patriots logo" width="28" height="28"></div>
+      <div class="fan-body">
+        <div class="team-line"><span>Patriots</span><span class="record">7-6</span></div>
+        <div class="who">CuckyBucky&KingGordonII · Ashton Bottom Jeantys · The DynaSteve</div>
+        <div class="note">Lost 10-9 to Minnesota on Thursday night, with Rhamondre Stevenson (7.5) and Hunter Henry (7.3) in Brandon's lineup.</div>
+      </div>
+    </div>
+
+    <div class="fan-group" style="--fan-color:#000000">
+      <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/pit.png" alt="Pittsburgh Steelers logo" width="28" height="28"></div>
+      <div class="fan-body">
+        <div class="team-line"><span>Steelers</span><span class="record">8-5</span></div>
+        <div class="who">123 Packers</div>
+        <div class="note">Lost 27-9 in Jacksonville on Monday night, the game where Trevor Lawrence got his concussion. Ryan started exactly one player all weekend.</div>
+      </div>
+    </div>
+
+    <div class="fan-group" style="--fan-color:#06424d">
+      <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/phi.png" alt="Philadelphia Eagles logo" width="28" height="28"></div>
+      <div class="fan-body">
+        <div class="team-line"><span>Eagles</span><span class="record">4-9</span></div>
+        <div class="who">Bill Cosby-Merritt</div>
+        <div class="note">Shut out 27-0 at home by the Colts. Anthony Richardson, Will's quarterback, scored 26.5 in that game.</div>
+      </div>
+    </div>
+
+    <div class="fan-group" style="--fan-color:#003c7f">
+      <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png" alt="New York Giants logo" width="28" height="28"></div>
+      <div class="fan-body">
+        <div class="team-line"><span>Giants</span><span class="record">7-5-1</span></div>
+        <div class="who">Dianna's DoubleDeez · Sun God's Chosen People · Jaxson Eat My Dartbox</div>
+        <div class="note">Lost 38-10 in Seattle. The commissioner was the only Giants fan here who won anything, and it came against Wimmer, another Giants fan.</div>
       </div>
     </div>
 
@@ -950,43 +1053,7 @@
       <div class="fan-body">
         <div class="team-line"><span>Cowboys</span><span class="record">5-8</span></div>
         <div class="who">Fuck them picks</div>
-        <div class="note">Lost 36-10 in Seattle on Monday night. That's the game that cost Jack the median: Dak, Pickens and Aubrey scored 17.12 combined.</div>
-      </div>
-    </div>
-
-    <div class="fan-group" style="--fan-color:#002a5c">
-      <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/ne.png" alt="New England Patriots logo" width="28" height="28"></div>
-      <div class="fan-body">
-        <div class="team-line"><span>Patriots</span><span class="record">7-5</span></div>
-        <div class="who">CuckyBucky&KingGordonII · Ashton Bottom Jeantys · The DynaSteve</div>
-        <div class="note">Beat Buffalo 26-24. Rhamondre Stevenson and Hunter Henry were in Brandon's lineup, and Brandon went 2-0.</div>
-      </div>
-    </div>
-
-    <div class="fan-group" style="--fan-color:#000000">
-      <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/pit.png" alt="Pittsburgh Steelers logo" width="28" height="28"></div>
-      <div class="fan-body">
-        <div class="team-line"><span>Steelers</span><span class="record">8-4</span></div>
-        <div class="who">123 Packers</div>
-        <div class="note">Beat Houston 13-10 on Sunday night. Ryan renamed his team after the Packers this week anyway.</div>
-      </div>
-    </div>
-
-    <div class="fan-group" style="--fan-color:#06424d">
-      <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/phi.png" alt="Philadelphia Eagles logo" width="28" height="28"></div>
-      <div class="fan-body">
-        <div class="team-line"><span>Eagles</span><span class="record">4-8</span></div>
-        <div class="who">Bill Cosby-Merritt</div>
-        <div class="note">Lost 39-38 in Arizona. Will's fantasy lineup didn't show up either, and Ryan picked up the Eagles defense right before it gave up 39.</div>
-      </div>
-    </div>
-
-    <div class="fan-group" style="--fan-color:#003c7f">
-      <div class="team-logo-wrap"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png" alt="New York Giants logo" width="28" height="28"></div>
-      <div class="fan-body">
-        <div class="team-line"><span>Giants</span><span class="record">7-4-1</span></div>
-        <div class="who">Dianna's DoubleDeez · Sun God's Chosen People · Jaxson Eat My Dartbox</div>
-        <div class="note">Lost 33-23 to the 49ers. The commissioner was the only Giants fan here to win anything this week, and it was a median win.</div>
+        <div class="note">Bye week. Nick could have used one too: 146.74 against Steve's 228.72.</div>
       </div>
     </div>
   </section>
@@ -1008,6 +1075,7 @@
         <li><a href="#" onclick="return false;">Week 10</a> — The DynaSteve 19-1 with a season-high 241.32; closest game of the year, 201.7–201.18; biggest blowout: The DynaSteve over Jaxson Eat My Dartbox</li>
         <li><a href="#" onclick="return false;">Week 11</a> — The DynaSteve 20-2 after losing to RIP Puka; the tank bowl ended 4 to -9; biggest blowout: Fuck them picks over Josh Allen and Scrubs (220.26–144.02)</li>
         <li><a href="#" onclick="return false;">Week 12</a> — Thanksgiving week; Fuck them picks put up 189.32 on Thursday alone; Brandon beat Will for the median by 0.18; biggest blowout: Sun God's Chosen People over Spoo's Tank for J Smith</li>
+        <li><a href="#" onclick="return false;">Week 13</a> — Will pulled his lineup and Joe got two wins; Jack missed the median by 3.52 on Monday night; biggest blowout: Fuck them picks over Jaxson Eat My Dartbox (154.52–0)</li>
       </ul>
     </details>
   </section>
