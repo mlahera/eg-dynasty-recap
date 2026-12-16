@@ -154,7 +154,8 @@
   .bar-label { flex: 0 0 150px; font-size: 0.85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .bar-track { flex: 1; height: 14px; background: var(--track); border-radius: 7px; position: relative; overflow: hidden; }
   .bar-fill { height: 100%; border-radius: 7px; background: linear-gradient(90deg, var(--accent-soft), var(--accent)); }
-  .bar-value { flex: 0 0 42px; text-align: right; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--muted); }
+  .bar-med { display: block; font-size: 0.68rem; line-height: 1.1; white-space: nowrap; }
+  .bar-value { flex: 0 0 56px; text-align: right; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--muted); }
 
   .luck-row { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
   .luck-label { flex: 0 0 150px; font-size: 0.85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -239,32 +240,32 @@
     <h2>🏆 Championship Windows</h2>
     <p class="subtitle">Blend of record, roster age, and future draft capital. Regular season complete. The DynaSteve and Fuck them picks have byes; the playoffs start in Week 15.</p>
     <div class="window-grid">
-      <div class="window-card"><div class="team">Dianna&#x27;s DoubleDeez</div><span class="chip sustained">Sustained Contender</span><div class="stats">14-14 · age 25.2 · 11 future picks</div></div>
-      <div class="window-card"><div class="team">Bill Cosby-Merritt</div><span class="chip rebuilding">Rebuilding</span><div class="stats">11-17 · age 26.3 · 11 future picks</div></div>
-      <div class="window-card"><div class="team">Fuck them picks</div><span class="chip win-now">Win Now</span><div class="stats">21-7 · age 28.1 · 8 future picks</div></div>
-      <div class="window-card"><div class="team">CuckyBucky&amp;KingGordonII</div><span class="chip rebuilding">Rebuilding</span><div class="stats">13-15 · age 24.8 · 11 future picks</div></div>
-      <div class="window-card"><div class="team">Tucking DicK</div><span class="chip sustained">Sustained Contender</span><div class="stats">14-14 · age 26.4 · 14 future picks</div></div>
-      <div class="window-card"><div class="team">Ashton Bottom Jeantys</div><span class="chip win-now">Win Now</span><div class="stats">18-10 · age 25.8 · 8 future picks</div></div>
-      <div class="window-card"><div class="team">Sun God&#x27;s Chosen People</div><span class="chip sustained">Sustained Contender</span><div class="stats">17-11 · age 25.3 · 10 future picks</div></div>
-      <div class="window-card"><div class="team">123 Packers</div><span class="chip rebuilding">Rebuilding</span><div class="stats">3-25 · age 23.8 · 10 future picks</div></div>
-      <div class="window-card"><div class="team">Jaxson Eat My Dartbox</div><span class="chip retooling">Retooling</span><div class="stats">3-25 · age 27.8 · 10 future picks</div></div>
-      <div class="window-card"><div class="team">The DynaSteve</div><span class="chip win-now">Win Now</span><div class="stats">26-2 · age 26.6 · 7 future picks</div></div>
+      <div class="window-card"><div class="team">Dianna&#x27;s DoubleDeez</div><span class="chip sustained">Sustained Contender</span><div class="stats">14-14 · age 25.7 · 11 future picks</div></div>
+      <div class="window-card"><div class="team">Bill Cosby-Merritt</div><span class="chip rebuilding">Rebuilding</span><div class="stats">11-17 · age 26.8 · 11 future picks</div></div>
+      <div class="window-card"><div class="team">Fuck them picks</div><span class="chip win-now">Win Now</span><div class="stats">21-7 · age 28.6 · 8 future picks</div></div>
+      <div class="window-card"><div class="team">CuckyBucky&amp;KingGordonII</div><span class="chip rebuilding">Rebuilding</span><div class="stats">13-15 · age 25.5 · 11 future picks</div></div>
+      <div class="window-card"><div class="team">Tucking DicK</div><span class="chip sustained">Sustained Contender</span><div class="stats">14-14 · age 26.8 · 14 future picks</div></div>
+      <div class="window-card"><div class="team">Ashton Bottom Jeantys</div><span class="chip win-now">Win Now</span><div class="stats">18-10 · age 26.3 · 8 future picks</div></div>
+      <div class="window-card"><div class="team">Sun God&#x27;s Chosen People</div><span class="chip sustained">Sustained Contender</span><div class="stats">17-11 · age 25.8 · 10 future picks</div></div>
+      <div class="window-card"><div class="team">123 Packers</div><span class="chip rebuilding">Rebuilding</span><div class="stats">3-25 · age 24.4 · 10 future picks</div></div>
+      <div class="window-card"><div class="team">Jaxson Eat My Dartbox</div><span class="chip retooling">Retooling</span><div class="stats">3-25 · age 28.4 · 10 future picks</div></div>
+      <div class="window-card"><div class="team">The DynaSteve</div><span class="chip win-now">Win Now</span><div class="stats">26-2 · age 27.1 · 7 future picks</div></div>
     </div>
   </section>
 
   <section class="sec-teal">
     <h2>📈 Roster Age Curve</h2>
-    <p class="subtitle">Average age of each team's full roster, taxi squad included — the taxi stash is part of a dynasty team's real age profile, not a separate "future" bucket.</p>
-    <div class="bar-row"><div class="bar-label">123 Packers</div><div class="bar-track"><div class="bar-fill" style="width:30%"></div></div><div class="bar-value">23.8</div></div>
-    <div class="bar-row"><div class="bar-label">CuckyBucky&amp;KingGordonII</div><div class="bar-track"><div class="bar-fill" style="width:46%"></div></div><div class="bar-value">24.8</div></div>
-    <div class="bar-row"><div class="bar-label">Dianna&#x27;s DoubleDeez</div><div class="bar-track"><div class="bar-fill" style="width:52%"></div></div><div class="bar-value">25.2</div></div>
-    <div class="bar-row"><div class="bar-label">Sun God&#x27;s Chosen People</div><div class="bar-track"><div class="bar-fill" style="width:54%"></div></div><div class="bar-value">25.3</div></div>
-    <div class="bar-row"><div class="bar-label">Ashton Bottom Jeantys</div><div class="bar-track"><div class="bar-fill" style="width:62%"></div></div><div class="bar-value">25.8</div></div>
-    <div class="bar-row"><div class="bar-label">Bill Cosby-Merritt</div><div class="bar-track"><div class="bar-fill" style="width:70%"></div></div><div class="bar-value">26.3</div></div>
-    <div class="bar-row"><div class="bar-label">Tucking DicK</div><div class="bar-track"><div class="bar-fill" style="width:72%"></div></div><div class="bar-value">26.4</div></div>
-    <div class="bar-row"><div class="bar-label">The DynaSteve</div><div class="bar-track"><div class="bar-fill" style="width:75%"></div></div><div class="bar-value">26.6</div></div>
-    <div class="bar-row"><div class="bar-label">Jaxson Eat My Dartbox</div><div class="bar-track"><div class="bar-fill" style="width:95%"></div></div><div class="bar-value">27.8</div></div>
-    <div class="bar-row"><div class="bar-label">Fuck them picks</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="bar-value">28.1</div></div>
+    <p class="subtitle">Average age of each team's full roster, taxi squad included, since the taxi stash is part of a dynasty team's real age profile. Ages come from each player's birth date, the same way Sleeper's Roster Analysis screen does it, as of December 15. The smaller number is the roster's median age.</p>
+    <div class="bar-row"><div class="bar-label">123 Packers</div><div class="bar-track"><div class="bar-fill" style="width:26%"></div></div><div class="bar-value">24.4<span class="bar-med">med 24.0</span></div></div>
+    <div class="bar-row"><div class="bar-label">CuckyBucky&amp;KingGordonII</div><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div><div class="bar-value">25.5<span class="bar-med">med 25.0</span></div></div>
+    <div class="bar-row"><div class="bar-label">Dianna&#x27;s DoubleDeez</div><div class="bar-track"><div class="bar-fill" style="width:49%"></div></div><div class="bar-value">25.7<span class="bar-med">med 25.4</span></div></div>
+    <div class="bar-row"><div class="bar-label">Sun God&#x27;s Chosen People</div><div class="bar-track"><div class="bar-fill" style="width:51%"></div></div><div class="bar-value">25.8<span class="bar-med">med 25.1</span></div></div>
+    <div class="bar-row"><div class="bar-label">Ashton Bottom Jeantys</div><div class="bar-track"><div class="bar-fill" style="width:59%"></div></div><div class="bar-value">26.3<span class="bar-med">med 26.1</span></div></div>
+    <div class="bar-row"><div class="bar-label">Tucking DicK</div><div class="bar-track"><div class="bar-fill" style="width:68%"></div></div><div class="bar-value">26.8<span class="bar-med">med 26.8</span></div></div>
+    <div class="bar-row"><div class="bar-label">Bill Cosby-Merritt</div><div class="bar-track"><div class="bar-fill" style="width:69%"></div></div><div class="bar-value">26.8<span class="bar-med">med 25.8</span></div></div>
+    <div class="bar-row"><div class="bar-label">The DynaSteve</div><div class="bar-track"><div class="bar-fill" style="width:75%"></div></div><div class="bar-value">27.1<span class="bar-med">med 25.0</span></div></div>
+    <div class="bar-row"><div class="bar-label">Jaxson Eat My Dartbox</div><div class="bar-track"><div class="bar-fill" style="width:98%"></div></div><div class="bar-value">28.4<span class="bar-med">med 27.9</span></div></div>
+    <div class="bar-row"><div class="bar-label">Fuck them picks</div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="bar-value">28.6<span class="bar-med">med 28.1</span></div></div>
   </section>
 
   <section class="sec-purple">
